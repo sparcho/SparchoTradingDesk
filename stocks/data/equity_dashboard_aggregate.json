@@ -1,7 +1,7 @@
 {
   "schema_version": "v1.1",
   "doc_type": "equity_dashboard_aggregate",
-  "emitted_at_utc": "2026-12-01T15:54:26+00:00",
+  "emitted_at_utc": "2026-12-01T20:50:03+00:00",
   "meta": {
     "doctrine_refs": [
       "V-31",
@@ -11,7 +11,7 @@
     "held_count": 6,
     "held_locked": true,
     "lens_run_date": "2026-12-01",
-    "last_price_refresh": "2026-12-01T15:54:26+00:00"
+    "last_price_refresh": "2026-12-01T20:50:03+00:00"
   },
   "book": {
     "as_of": "2026-12-01",
@@ -1452,7 +1452,8 @@
     "sessions_stale": 0,
     "status": "OK",
     "score_version": "F128",
-    "refreshed_at_utc": "2026-12-01T15:54:26+00:00"
+    "refreshed_at_utc": "2026-12-01T20:50:03+00:00",
+    "error": "live pull lagged (price_as_of 2026-11-30 < published 2026-12-01); kept the fresher stamp — no regression"
   },
   "flags": {
     "P0": [
@@ -2069,14 +2070,14 @@
       {
         "id": "TNX",
         "status": "FAIL",
-        "reading": "5.04%",
+        "reading": "5.05%",
         "threshold": "<4.45%",
         "note": "4.939 vs <4.45% -> FAIL (auto-refreshed 2026-12-01 05:44 IST) -- macro context only -- S5.2 not enforced for equity (operator 2026-11-02)"
       },
       {
         "id": "DXY",
         "status": "REDUCE",
-        "reading": "104.57",
+        "reading": "104.71",
         "threshold": "<102",
         "note": "104.372 vs <102 -> REDUCE (auto-refreshed 2026-12-01 05:44 IST) -- >102 weekly close = reduce-50 (V-06)"
       },
@@ -2090,7 +2091,7 @@
       {
         "id": "HORMUZ",
         "status": "OK",
-        "reading": "oil $91.83",
+        "reading": "oil $91.98",
         "threshold": "oil <$105",
         "note": "89.22 vs oil <$105 -> OK (auto-refreshed 2026-12-01 05:44 IST) -- war-premium / S10.1 correlated-cascade gate (Brent proxy)"
       },
@@ -2111,7 +2112,7 @@
     ],
     "macro": {
       "TNX": {
-        "value": 5.039999961853027,
+        "value": 5.053999900817871,
         "as_of": "2026-11-30T19:22:50+0530",
         "gate_status": "FAIL",
         "gate_threshold": "<4.45%"
@@ -2123,13 +2124,13 @@
         "gate_threshold": "<94 / <96 wkly"
       },
       "DXY": {
-        "value": 104.56500244140625,
+        "value": 104.70500183105469,
         "as_of": "2026-11-30T19:22:50+0530",
         "gate_status": "REDUCE",
         "gate_threshold": "<102"
       },
       "BRENT": {
-        "value": 91.83000183105469,
+        "value": 91.9800033569336,
         "as_of": "2026-11-30T19:22:50+0530",
         "gate_status": "OK",
         "gate_threshold": "oil <$105"
@@ -13143,11 +13144,11 @@
   },
   "staleness": {
     "schema": "v1",
-    "computed_at_utc": "2026-12-01T15:54:26+00:00",
+    "computed_at_utc": "2026-12-01T20:50:03+00:00",
     "desk": "equity",
     "any_stale": true,
     "any_dim": false,
-    "worst": "warn",
+    "worst": "alert",
     "items": [
       {
         "id": "daytrade_fires",
@@ -13189,7 +13190,7 @@
         "reason": "fresh — YELLOW (score 53, 2026-12-01)",
         "since": "2026-12-01",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": "regime_refresh",
         "ui_targets": [
           "regime-card"
@@ -13216,10 +13217,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-12-01 (0 session(s) behind)",
+        "reason": "fresh - as-of 2026-12-01 (1 session(s) behind)",
         "since": "2026-12-01",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13258,10 +13259,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-12-01 (0 session(s) behind)",
+        "reason": "fresh - as-of 2026-12-01 (1 session(s) behind)",
         "since": "2026-12-01",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13269,13 +13270,13 @@
         "id": "block:daytrade_inputs",
         "subsystem": "equity",
         "label": "Block daytrade_inputs",
-        "is_stale": false,
-        "severity": "info",
+        "is_stale": true,
+        "severity": "alert",
         "dim": false,
-        "reason": "fresh - as-of 2026-11-30 (1 session(s) behind)",
+        "reason": "STALE — as-of 2026-11-30 is 2 session(s) behind today (tolerance 1); produced by screener_runner.py on the laptop substrate.",
         "since": "2026-11-30",
         "age_min": null,
-        "sessions_stale": 1,
+        "sessions_stale": 2,
         "heal": null,
         "ui_targets": []
       },
@@ -13289,7 +13290,7 @@
         "reason": "no freshness SLA by declaration - as-of 2026-12-01 is the furthest date IN the block, not when it was last updated; F260727 routing layer: open decisions with owners and deadlines, derived from FLAGS frontmatter. allow_empty is correct - zero open decisions is a real and good state. It has no freshness SLA because it moves only when a flag does; what matters is that OVERDUE items reach the desk.",
         "since": "2026-12-01",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13297,13 +13298,13 @@
         "id": "block:fib_confluences",
         "subsystem": "equity",
         "label": "Block fib_confluences",
-        "is_stale": false,
-        "severity": "info",
+        "is_stale": true,
+        "severity": "alert",
         "dim": false,
-        "reason": "fresh - as-of 2026-11-30 (1 session(s) behind)",
+        "reason": "STALE — as-of 2026-11-30 is 2 session(s) behind today (tolerance 1); produced by ci_fib_refresh.py (cloud) / fib_confluence_feed.py on the cloud substrate.",
         "since": "2026-11-30",
         "age_min": null,
-        "sessions_stale": 1,
+        "sessions_stale": 2,
         "heal": null,
         "ui_targets": []
       },
@@ -13317,7 +13318,7 @@
         "reason": "no freshness SLA by declaration - as-of 2026-12-01 is the furthest date IN the block, not when it was last updated; F260725 C1: fib study coverage, the tracker that replaced the retired screener-alpha panel. Moves only when the operator banks a new read, so it has no freshness SLA - but the count must be non-zero, since zero verified banks means the fire gate can never fire.",
         "since": "2026-12-01",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13328,10 +13329,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-12-01 (0 session(s) behind)",
+        "reason": "fresh - as-of 2026-12-01 (1 session(s) behind)",
         "since": "2026-12-01",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13339,13 +13340,13 @@
         "id": "block:fib_radar",
         "subsystem": "equity",
         "label": "Block fib_radar",
-        "is_stale": false,
-        "severity": "info",
+        "is_stale": true,
+        "severity": "warn",
         "dim": false,
-        "reason": "fresh - as-of 2026-11-30 (1 session(s) behind)",
+        "reason": "STALE — as-of 2026-11-30 is 2 session(s) behind today (tolerance 1); produced by fib_confluence_source.py via emit on the cloud substrate.",
         "since": "2026-11-30",
         "age_min": null,
-        "sessions_stale": 1,
+        "sessions_stale": 2,
         "heal": null,
         "ui_targets": []
       },
@@ -13356,10 +13357,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-12-01 (0 session(s) behind)",
+        "reason": "fresh - as-of 2026-12-01 (1 session(s) behind)",
         "since": "2026-12-01",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13370,10 +13371,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-09-30 (44 session(s) behind)",
+        "reason": "fresh - as-of 2026-09-30 (45 session(s) behind)",
         "since": "2026-09-30",
         "age_min": null,
-        "sessions_stale": 44,
+        "sessions_stale": 45,
         "heal": null,
         "ui_targets": []
       },
@@ -13384,10 +13385,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-12-01 (0 session(s) behind)",
+        "reason": "fresh - as-of 2026-12-01 (1 session(s) behind)",
         "since": "2026-12-01",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13398,10 +13399,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-11-30 (1 session(s) behind)",
+        "reason": "fresh - as-of 2026-11-30 (2 session(s) behind)",
         "since": "2026-11-30",
         "age_min": null,
-        "sessions_stale": 1,
+        "sessions_stale": 2,
         "heal": null,
         "ui_targets": []
       },
@@ -13412,10 +13413,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-12-01 (0 session(s) behind)",
+        "reason": "fresh - as-of 2026-12-01 (1 session(s) behind)",
         "since": "2026-12-01",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13426,10 +13427,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-12-01 (0 session(s) behind)",
+        "reason": "fresh - as-of 2026-12-01 (1 session(s) behind)",
         "since": "2026-12-01",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13437,13 +13438,13 @@
         "id": "block:signal_perf",
         "subsystem": "equity",
         "label": "Block signal_perf",
-        "is_stale": false,
-        "severity": "info",
+        "is_stale": true,
+        "severity": "alert",
         "dim": false,
-        "reason": "fresh - as-of 2026-11-30 (1 session(s) behind)",
+        "reason": "STALE — as-of 2026-11-30 is 2 session(s) behind today (tolerance 1); produced by signal_ledger.py on the laptop substrate.",
         "since": "2026-11-30",
         "age_min": null,
-        "sessions_stale": 1,
+        "sessions_stale": 2,
         "heal": null,
         "ui_targets": []
       },
@@ -13468,10 +13469,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh — as-of 2026-12-01 (0 session(s) behind) [carried: sealed, not re-read from here]",
+        "reason": "fresh — as-of 2026-12-01 (1 session(s) behind) [carried: sealed, not re-read from here]",
         "since": "2026-12-01",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13479,13 +13480,13 @@
         "id": "block:held",
         "subsystem": "equity",
         "label": "Block held",
-        "is_stale": false,
-        "severity": "info",
+        "is_stale": true,
+        "severity": "alert",
         "dim": false,
-        "reason": "fresh — as-of 2026-11-30 (1 session(s) behind) [carried: sealed, not re-read from here]",
+        "reason": "STALE — as-of 2026-11-30 is 2 session(s) behind today (tolerance 1); produced by refresh_prices.py on the cloud substrate. [carried: this block is sealed and cannot be re-read from here]",
         "since": "2026-11-30",
         "age_min": null,
-        "sessions_stale": 1,
+        "sessions_stale": 2,
         "heal": null,
         "ui_targets": []
       },
@@ -13496,10 +13497,10 @@
         "is_stale": true,
         "severity": "warn",
         "dim": false,
-        "reason": "STALE — as-of 2026-07-28 is 90 session(s) behind today (tolerance 70); produced by order_book_tracker.py (F100) on the laptop substrate. [carried: this block is sealed and cannot be re-read from here]",
+        "reason": "STALE — as-of 2026-07-28 is 91 session(s) behind today (tolerance 70); produced by order_book_tracker.py (F100) on the laptop substrate. [carried: this block is sealed and cannot be re-read from here]",
         "since": "2026-07-28",
         "age_min": null,
-        "sessions_stale": 90,
+        "sessions_stale": 91,
         "heal": null,
         "ui_targets": []
       },
@@ -13510,10 +13511,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh — as-of 2026-12-01 (0 session(s) behind) [carried: sealed, not re-read from here]",
+        "reason": "fresh — as-of 2026-12-01 (1 session(s) behind) [carried: sealed, not re-read from here]",
         "since": "2026-12-01",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13524,10 +13525,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh — as-of 2026-11-30 (1 session(s) behind) [carried: sealed, not re-read from here]",
+        "reason": "fresh — as-of 2026-11-30 (2 session(s) behind) [carried: sealed, not re-read from here]",
         "since": "2026-11-30",
         "age_min": null,
-        "sessions_stale": 1,
+        "sessions_stale": 2,
         "heal": null,
         "ui_targets": []
       },
@@ -13538,10 +13539,10 @@
         "is_stale": true,
         "severity": "warn",
         "dim": false,
-        "reason": "STALE — as-of 2026-11-12 is 13 session(s) behind today (tolerance 10); produced by real_scorecard.py on the operator substrate. [carried: this block is sealed and cannot be re-read from here]",
+        "reason": "STALE — as-of 2026-11-12 is 14 session(s) behind today (tolerance 10); produced by real_scorecard.py on the operator substrate. [carried: this block is sealed and cannot be re-read from here]",
         "since": "2026-11-12",
         "age_min": null,
-        "sessions_stale": 13,
+        "sessions_stale": 14,
         "heal": null,
         "ui_targets": []
       },
@@ -13552,10 +13553,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh — as-of 2026-11-29 (2 session(s) behind) [carried: sealed, not re-read from here]",
+        "reason": "fresh — as-of 2026-11-29 (3 session(s) behind) [carried: sealed, not re-read from here]",
         "since": "2026-11-29",
         "age_min": null,
-        "sessions_stale": 2,
+        "sessions_stale": 3,
         "heal": null,
         "ui_targets": []
       },
@@ -13566,7 +13567,7 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "empty by declaration (allow_empty) — nothing to date; producer trade_tracker_emit.py liveness is judged by its dated sibling blocks [carried: sealed, not re-read from here] [carried: sealed, not re-read from here] [carried: sealed, not re-read from here] [carried: sealed, not re-read from here]",
+        "reason": "empty by declaration (allow_empty) — nothing to date; producer trade_tracker_emit.py liveness is judged by its dated sibling blocks [carried: sealed, not re-read from here] [carried: sealed, not re-read from here] [carried: sealed, not re-read from here] [carried: sealed, not re-read from here] [carried: sealed, not re-read from here]",
         "since": null,
         "age_min": null,
         "sessions_stale": null,
@@ -13580,10 +13581,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh — as-of 2026-11-30 (1 session(s) behind) [carried: sealed, not re-read from here]",
+        "reason": "fresh — as-of 2026-11-30 (2 session(s) behind) [carried: sealed, not re-read from here]",
         "since": "2026-11-30",
         "age_min": null,
-        "sessions_stale": 1,
+        "sessions_stale": 2,
         "heal": null,
         "ui_targets": []
       },
@@ -13594,10 +13595,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh — as-of 2026-12-01 (0 session(s) behind) [carried: sealed, not re-read from here]",
+        "reason": "fresh — as-of 2026-12-01 (1 session(s) behind) [carried: sealed, not re-read from here]",
         "since": "2026-12-01",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13608,10 +13609,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh — as-of 2026-12-01 (0 session(s) behind) [carried: sealed, not re-read from here]",
+        "reason": "fresh — as-of 2026-12-01 (1 session(s) behind) [carried: sealed, not re-read from here]",
         "since": "2026-12-01",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       }
