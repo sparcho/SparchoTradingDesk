@@ -1,8 +1,52 @@
 {
   "schema_version": "v1",
   "doc_type": "notifications_feed",
-  "updated_at_utc": "2026-12-01T05:20:52+00:00",
+  "updated_at_utc": "2026-12-02T00:49:26+00:00",
   "events": [
+    {
+      "ts": "2026-12-02T06:19:18+05:30",
+      "ts_utc": "2026-12-02T00:49:18+00:00",
+      "severity": "🟡",
+      "level": "warn",
+      "subsystem": "equity-dashboard",
+      "spotted": "equity aggregate 239m stale (tol 90m, off-hours)",
+      "action_taken": "re-triggered live-refresh Action",
+      "outcome": "pending",
+      "source": "cloud-watchdog"
+    },
+    {
+      "ts": "2026-12-02T06:19:21+05:30",
+      "ts_utc": "2026-12-02T00:49:21+00:00",
+      "severity": "🟡",
+      "level": "warn",
+      "subsystem": "silver-dashboard",
+      "spotted": "silver aggregate 748m stale",
+      "action_taken": "re-triggered silver 20-min refresh Action",
+      "outcome": "pending",
+      "source": "cloud-watchdog"
+    },
+    {
+      "ts": "2026-12-02T06:19:21+05:30",
+      "ts_utc": "2026-12-02T00:49:21+00:00",
+      "severity": "🔴",
+      "level": "alert",
+      "subsystem": "equity:live-parity",
+      "spotted": "LIVE site shows 4 grayed item(s): block:daytrade_inputs, block:fib_confluences, block:signal_perf, block:held",
+      "action_taken": "logged - refresh re-triggered. No producer is recorded on these blocks, so ownership cannot be attributed - that is itself the finding.. If a block stays grayed across runs, check whether its PRODUCER is failing before suspecting the build or CDN.",
+      "outcome": "pending",
+      "source": "cloud-watchdog"
+    },
+    {
+      "ts": "2026-12-02T06:19:22+05:30",
+      "ts_utc": "2026-12-02T00:49:22+00:00",
+      "severity": "🔴",
+      "level": "alert",
+      "subsystem": "silver:live-parity",
+      "spotted": "LIVE site shows 2 grayed item(s): block:sr_levels, block:thesis_gates",
+      "action_taken": "logged - refresh re-triggered. No producer is recorded on these blocks, so ownership cannot be attributed - that is itself the finding.. If a block stays grayed across runs, check whether its PRODUCER is failing before suspecting the build or CDN.",
+      "outcome": "pending",
+      "source": "cloud-watchdog"
+    },
     {
       "ts": "2026-12-01T10:50:46+05:30",
       "ts_utc": "2026-12-01T05:20:46+00:00",
@@ -506,50 +550,6 @@
       "subsystem": "silver-dashboard",
       "spotted": "silver aggregate 647m stale",
       "action_taken": "re-triggered silver 20-min refresh Action",
-      "outcome": "pending",
-      "source": "cloud-watchdog"
-    },
-    {
-      "ts": "2026-11-24T04:39:09+05:30",
-      "ts_utc": "2026-11-23T23:09:09+00:00",
-      "severity": "🔴",
-      "level": "alert",
-      "subsystem": "silver:live-parity",
-      "spotted": "LIVE site shows 1 grayed item(s): block:sr_levels",
-      "action_taken": "logged - refresh re-triggered. No producer is recorded on these blocks, so ownership cannot be attributed - that is itself the finding.. If a block stays grayed across runs, check whether its PRODUCER is failing before suspecting the build or CDN.",
-      "outcome": "pending",
-      "source": "cloud-watchdog"
-    },
-    {
-      "ts": "2026-11-23T17:04:52+05:30",
-      "ts_utc": "2026-11-23T11:34:52+00:00",
-      "severity": "🟡",
-      "level": "warn",
-      "subsystem": "silver:silver_book",
-      "spotted": "(event redacted — would have exposed sensitive data)",
-      "action_taken": "(redacted)",
-      "outcome": "pending",
-      "source": "cloud-watchdog"
-    },
-    {
-      "ts": "2026-11-23T17:04:48+05:30",
-      "ts_utc": "2026-11-23T11:34:48+00:00",
-      "severity": "🔴",
-      "level": "alert",
-      "subsystem": "silver:live-parity",
-      "spotted": "LIVE site shows 1 grayed item(s): block:sr_levels",
-      "action_taken": "logged - refresh re-triggered. No producer is recorded on these blocks, so ownership cannot be attributed - that is itself the finding.. If a block stays grayed across runs, check whether its PRODUCER is failing before suspecting the build or CDN.",
-      "outcome": "pending",
-      "source": "cloud-watchdog"
-    },
-    {
-      "ts": "2026-11-23T06:47:05+05:30",
-      "ts_utc": "2026-11-23T01:17:05+00:00",
-      "severity": "🟡",
-      "level": "warn",
-      "subsystem": "equity-dashboard",
-      "spotted": "equity aggregate 383m stale (tol 90m, off-hours)",
-      "action_taken": "re-triggered live-refresh Action",
       "outcome": "pending",
       "source": "cloud-watchdog"
     }
