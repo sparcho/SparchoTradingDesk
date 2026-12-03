@@ -2,7 +2,7 @@
   "schema_version": "v1.0",
   "doc_type": "stock_page",
   "ticker": "NH",
-  "emitted_at_utc": "2026-12-03T02:37:09+00:00",
+  "emitted_at_utc": "2026-12-03T13:10:20+00:00",
   "public": {
     "ticker": "NH",
     "name": "Narayana Hrudayalaya",
@@ -122,10 +122,10 @@
     "dr_briefs": [],
     "last_stock_ta": "PENDING",
     "live": {
-      "price": 1981.6,
-      "day_chg_pct": -0.821,
-      "week_chg_pct": 0.3748353763549723,
-      "date": "2026-12-02"
+      "price": 2051.5,
+      "day_chg_pct": 3.527,
+      "week_chg_pct": 2.3855866646703574,
+      "date": "2026-12-03"
     },
     "chart_kind": "candles",
     "ohlc": [
@@ -8843,50 +8843,93 @@
         1992.1,
         1961.1,
         1981.6
+      ],
+      [
+        "2026-12-03",
+        1983.9,
+        2055.0,
+        1982.1,
+        2051.5
       ]
     ],
     "sr_levels": [
       {
-        "method": "swing_high",
-        "kind": "SH1",
-        "price": 1931.5,
-        "as_of": "2026-12-02"
+        "method": "classical_pivot",
+        "kind": "PIVOT",
+        "price": 2029.53,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R1",
+        "price": 2076.97,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R2",
+        "price": 2102.43,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R3",
+        "price": 2149.87,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S1",
+        "price": 2004.07,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S2",
+        "price": 1956.63,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S3",
+        "price": 1931.17,
+        "as_of": "2026-12-03"
       },
       {
         "method": "swing_high",
-        "kind": "SH2",
-        "price": 1928.5,
-        "as_of": "2026-12-02"
+        "kind": "SH1",
+        "price": 1931.5,
+        "as_of": "2026-12-03"
       },
       {
         "method": "swing_low",
         "kind": "SL1",
         "price": 1646.9,
-        "as_of": "2026-12-02"
+        "as_of": "2026-12-03"
       },
       {
         "method": "sma",
         "kind": "SMA50",
-        "price": 1825.14,
-        "as_of": "2026-12-02"
+        "price": 1827.6,
+        "as_of": "2026-12-03"
       },
       {
         "method": "sma",
         "kind": "SMA200",
-        "price": 1848.69,
-        "as_of": "2026-12-02"
+        "price": 1850.22,
+        "as_of": "2026-12-03"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_HIGH",
         "price": 2080.3,
-        "as_of": "2026-12-02"
+        "as_of": "2026-12-03"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_LOW",
         "price": 1605.3,
-        "as_of": "2026-12-02"
+        "as_of": "2026-12-03"
       }
     ],
     "operator_levels": [],
@@ -8901,10 +8944,18 @@
       },
       {
         "label": "SUPPORT",
-        "price": 1848.69,
+        "price": 2029.53,
         "dir": "below",
         "kind": "watch",
-        "why": "200-day SMA",
+        "why": "classical pivot",
+        "auto": true
+      },
+      {
+        "label": "RESISTANCE",
+        "price": 2076.97,
+        "dir": "above",
+        "kind": "trim",
+        "why": "pivot R1",
         "auto": true
       },
       {
@@ -8919,25 +8970,32 @@
     "gate_levels_auto": true,
     "gate_check": [
       {
+        "label": "SUPPORT",
+        "price": 2029.53,
+        "dir": "below",
+        "kind": "watch",
+        "dist_pct": -1.0709237143553512
+      },
+      {
+        "label": "RESISTANCE",
+        "price": 2076.97,
+        "dir": "above",
+        "kind": "trim",
+        "dist_pct": 1.2415305873750817
+      },
+      {
         "label": "UPSIDE",
         "price": 2080.3,
         "dir": "above",
         "kind": "trim",
-        "dist_pct": 4.9808235769075635
-      },
-      {
-        "label": "SUPPORT",
-        "price": 1848.69,
-        "dir": "below",
-        "kind": "watch",
-        "dist_pct": -6.707206297941052
+        "dist_pct": 1.4038508408481687
       },
       {
         "label": "INVALIDATION",
         "price": 1605.3,
         "dir": "below",
         "kind": "inv",
-        "dist_pct": -18.98970528865563
+        "dist_pct": -21.749939068973923
       }
     ],
     "scenario_ladder": [
@@ -8950,7 +9008,7 @@
       {
         "case": "base",
         "label": "Base: Range / accumulate",
-        "level": 1981.6,
+        "level": 2051.5,
         "note": "holds current band"
       },
       {

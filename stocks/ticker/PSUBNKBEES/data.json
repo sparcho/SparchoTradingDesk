@@ -2,7 +2,7 @@
   "schema_version": "v1.0",
   "doc_type": "stock_page",
   "ticker": "PSUBNKBEES",
-  "emitted_at_utc": "2026-12-03T02:37:17+00:00",
+  "emitted_at_utc": "2026-12-03T13:10:28+00:00",
   "public": {
     "ticker": "PSUBNKBEES",
     "name": "Nippon India ETF Nifty PSU Bank BeES",
@@ -45,10 +45,10 @@
     "dr_briefs": [],
     "last_stock_ta": "PENDING",
     "live": {
-      "price": 106.65,
-      "day_chg_pct": -0.717,
-      "week_chg_pct": 0.02813731007315807,
-      "date": "2026-12-02"
+      "price": 105.01,
+      "day_chg_pct": -1.538,
+      "week_chg_pct": -1.9972001866542233,
+      "date": "2026-12-03"
     },
     "chart_kind": "candles",
     "ohlc": [
@@ -9039,9 +9039,58 @@
         107.97,
         105.75,
         106.65
+      ],
+      [
+        "2026-12-03",
+        107.75,
+        107.75,
+        104.76,
+        105.01
       ]
     ],
     "sr_levels": [
+      {
+        "method": "classical_pivot",
+        "kind": "PIVOT",
+        "price": 105.84,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R1",
+        "price": 106.92,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R2",
+        "price": 108.83,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R3",
+        "price": 109.91,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S1",
+        "price": 103.93,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S2",
+        "price": 102.85,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S3",
+        "price": 100.94,
+        "as_of": "2026-12-03"
+      },
       {
         "method": "swing_low",
         "kind": "SL1",
@@ -9085,10 +9134,18 @@
       },
       {
         "label": "SUPPORT",
-        "price": 95.39,
+        "price": 103.93,
         "dir": "below",
         "kind": "watch",
-        "why": "200-day SMA",
+        "why": "pivot S1",
+        "auto": true
+      },
+      {
+        "label": "RESISTANCE",
+        "price": 105.84,
+        "dir": "above",
+        "kind": "trim",
+        "why": "classical pivot",
         "auto": true
       },
       {
@@ -9103,25 +9160,32 @@
     "gate_levels_auto": true,
     "gate_check": [
       {
+        "label": "RESISTANCE",
+        "price": 105.84,
+        "dir": "above",
+        "kind": "trim",
+        "dist_pct": 0.7904009141986461
+      },
+      {
+        "label": "SUPPORT",
+        "price": 103.93,
+        "dir": "below",
+        "kind": "watch",
+        "dist_pct": -1.028473478716311
+      },
+      {
         "label": "UPSIDE",
         "price": 109.87,
         "dir": "above",
         "kind": "trim",
-        "dist_pct": 3.019221753398967
-      },
-      {
-        "label": "SUPPORT",
-        "price": 95.39,
-        "dir": "below",
-        "kind": "watch",
-        "dist_pct": -10.557899671823726
+        "dist_pct": 4.628130654223407
       },
       {
         "label": "INVALIDATION",
         "price": 87.46,
         "dir": "below",
         "kind": "inv",
-        "dist_pct": -17.993436474449144
+        "dist_pct": -16.712694029140092
       }
     ],
     "scenario_ladder": [
@@ -9134,7 +9198,7 @@
       {
         "case": "base",
         "label": "Base: Range / accumulate",
-        "level": 106.65,
+        "level": 105.01,
         "note": "holds current band"
       },
       {

@@ -2,7 +2,7 @@
   "schema_version": "v1.0",
   "doc_type": "stock_page",
   "ticker": "NEWGEN",
-  "emitted_at_utc": "2026-12-03T02:37:08+00:00",
+  "emitted_at_utc": "2026-12-03T13:10:20+00:00",
   "public": {
     "ticker": "NEWGEN",
     "name": "NEWGEN",
@@ -128,10 +128,10 @@
     ],
     "last_stock_ta": "PENDING",
     "live": {
-      "price": 412.7,
-      "day_chg_pct": -0.458,
-      "week_chg_pct": 0.35258358662613704,
-      "date": "2026-12-02"
+      "price": 411.7,
+      "day_chg_pct": -0.242,
+      "week_chg_pct": -0.4714130303396564,
+      "date": "2026-12-03"
     },
     "chart_kind": "candles",
     "ohlc": [
@@ -9129,44 +9129,93 @@
         416.2,
         410.0,
         412.7
+      ],
+      [
+        "2026-12-03",
+        412.65,
+        419.9,
+        410.5,
+        411.7
       ]
     ],
     "sr_levels": [
       {
+        "method": "classical_pivot",
+        "kind": "PIVOT",
+        "price": 414.03,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R1",
+        "price": 417.57,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R2",
+        "price": 423.43,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R3",
+        "price": 426.97,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S1",
+        "price": 408.17,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S2",
+        "price": 404.63,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S3",
+        "price": 398.77,
+        "as_of": "2026-12-03"
+      },
+      {
         "method": "swing_high",
         "kind": "SH1",
         "price": 493.9,
-        "as_of": "2026-12-02"
+        "as_of": "2026-12-03"
       },
       {
         "method": "swing_low",
         "kind": "SL1",
         "price": 442.55,
-        "as_of": "2026-12-02"
+        "as_of": "2026-12-03"
       },
       {
         "method": "sma",
         "kind": "SMA50",
-        "price": 452.19,
-        "as_of": "2026-12-02"
+        "price": 450.54,
+        "as_of": "2026-12-03"
       },
       {
         "method": "sma",
         "kind": "SMA200",
-        "price": 483.49,
-        "as_of": "2026-12-02"
+        "price": 482.78,
+        "as_of": "2026-12-03"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_HIGH",
         "price": 901.0,
-        "as_of": "2026-12-02"
+        "as_of": "2026-12-03"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_LOW",
         "price": 402.3,
-        "as_of": "2026-12-02"
+        "as_of": "2026-12-03"
       }
     ],
     "operator_levels": [],
@@ -9180,11 +9229,19 @@
         "auto": true
       },
       {
+        "label": "SUPPORT",
+        "price": 408.17,
+        "dir": "below",
+        "kind": "watch",
+        "why": "pivot S1",
+        "auto": true
+      },
+      {
         "label": "RESISTANCE",
-        "price": 452.19,
+        "price": 414.03,
         "dir": "above",
         "kind": "trim",
-        "why": "50-day SMA",
+        "why": "classical pivot",
         "auto": true
       },
       {
@@ -9199,25 +9256,32 @@
     "gate_levels_auto": true,
     "gate_check": [
       {
+        "label": "RESISTANCE",
+        "price": 414.03,
+        "dir": "above",
+        "kind": "trim",
+        "dist_pct": 0.5659460772407054
+      },
+      {
+        "label": "SUPPORT",
+        "price": 408.17,
+        "dir": "below",
+        "kind": "watch",
+        "dist_pct": -0.857420451785274
+      },
+      {
         "label": "INVALIDATION",
         "price": 402.3,
         "dir": "below",
         "kind": "inv",
-        "dist_pct": -2.51999030772958
-      },
-      {
-        "label": "RESISTANCE",
-        "price": 452.19,
-        "dir": "above",
-        "kind": "trim",
-        "dist_pct": 9.56869396656167
+        "dist_pct": -2.28321593393247
       },
       {
         "label": "UPSIDE",
         "price": 901.0,
         "dir": "above",
         "kind": "trim",
-        "dist_pct": 118.31839108311122
+        "dist_pct": 118.84867622054895
       }
     ],
     "scenario_ladder": [
@@ -9230,7 +9294,7 @@
       {
         "case": "base",
         "label": "Base: Range / accumulate",
-        "level": 412.7,
+        "level": 411.7,
         "note": "holds current band; reclaim Rs483 (200-SMA) to flip constructive"
       },
       {

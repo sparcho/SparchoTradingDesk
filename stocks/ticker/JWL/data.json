@@ -2,7 +2,7 @@
   "schema_version": "v1.0",
   "doc_type": "stock_page",
   "ticker": "JWL",
-  "emitted_at_utc": "2026-12-03T02:37:00+00:00",
+  "emitted_at_utc": "2026-12-03T13:10:12+00:00",
   "public": {
     "ticker": "JWL",
     "name": "Jupiter Wagons",
@@ -115,10 +115,10 @@
     "dr_briefs": [],
     "last_stock_ta": "PENDING",
     "live": {
-      "price": 205.96,
-      "day_chg_pct": -3.36,
-      "week_chg_pct": 11.095528345649724,
-      "date": "2026-12-02"
+      "price": 203.76,
+      "day_chg_pct": -1.068,
+      "week_chg_pct": -8.40600557403579,
+      "date": "2026-12-03"
     },
     "chart_kind": "candles",
     "ohlc": [
@@ -9263,38 +9263,87 @@
         214.01,
         205.13,
         205.96
+      ],
+      [
+        "2026-12-03",
+        207.59,
+        210.73,
+        203.0,
+        203.76
       ]
     ],
     "sr_levels": [
       {
+        "method": "classical_pivot",
+        "kind": "PIVOT",
+        "price": 205.83,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R1",
+        "price": 208.66,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R2",
+        "price": 213.56,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R3",
+        "price": 216.39,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S1",
+        "price": 200.93,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S2",
+        "price": 198.1,
+        "as_of": "2026-12-03"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S3",
+        "price": 193.2,
+        "as_of": "2026-12-03"
+      },
+      {
         "method": "swing_low",
         "kind": "SL1",
         "price": 173.39,
-        "as_of": "2026-12-02"
+        "as_of": "2026-12-03"
       },
       {
         "method": "sma",
         "kind": "SMA50",
-        "price": 207.03,
-        "as_of": "2026-12-02"
+        "price": 206.55,
+        "as_of": "2026-12-03"
       },
       {
         "method": "sma",
         "kind": "SMA200",
-        "price": 252.18,
-        "as_of": "2026-12-02"
+        "price": 251.64,
+        "as_of": "2026-12-03"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_HIGH",
         "price": 347.55,
-        "as_of": "2026-12-02"
+        "as_of": "2026-12-03"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_LOW",
         "price": 173.39,
-        "as_of": "2026-12-02"
+        "as_of": "2026-12-03"
       }
     ],
     "operator_levels": [],
@@ -9308,11 +9357,19 @@
         "auto": true
       },
       {
+        "label": "SUPPORT",
+        "price": 200.93,
+        "dir": "below",
+        "kind": "watch",
+        "why": "pivot S1",
+        "auto": true
+      },
+      {
         "label": "RESISTANCE",
-        "price": 207.03,
+        "price": 205.83,
         "dir": "above",
         "kind": "trim",
-        "why": "50-day SMA",
+        "why": "classical pivot",
         "auto": true
       },
       {
@@ -9328,24 +9385,31 @@
     "gate_check": [
       {
         "label": "RESISTANCE",
-        "price": 207.03,
+        "price": 205.83,
         "dir": "above",
         "kind": "trim",
-        "dist_pct": 0.5195183530782642
+        "dist_pct": 1.0159010600706821
+      },
+      {
+        "label": "SUPPORT",
+        "price": 200.93,
+        "dir": "below",
+        "kind": "watch",
+        "dist_pct": -1.3888888888888813
       },
       {
         "label": "INVALIDATION",
         "price": 173.39,
         "dir": "below",
         "kind": "inv",
-        "dist_pct": -15.813750242765595
+        "dist_pct": -14.904789948959563
       },
       {
         "label": "UPSIDE",
         "price": 347.55,
         "dir": "above",
         "kind": "trim",
-        "dist_pct": 68.74635851621674
+        "dist_pct": 70.56831566548883
       }
     ],
     "scenario_ladder": [
@@ -9358,7 +9422,7 @@
       {
         "case": "base",
         "label": "Base: Range / accumulate",
-        "level": 205.96,
+        "level": 203.76,
         "note": "holds current band; reclaim Rs252 (200-SMA) to flip constructive"
       },
       {
