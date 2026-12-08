@@ -2,7 +2,7 @@
   "schema_version": "v1.0",
   "doc_type": "stock_page",
   "ticker": "IDEAFORGE",
-  "emitted_at_utc": "2026-12-08T00:45:10+00:00",
+  "emitted_at_utc": "2026-12-08T14:42:24+00:00",
   "public": {
     "ticker": "IDEAFORGE",
     "name": "ideaForge Technology Ltd",
@@ -100,10 +100,10 @@
     ],
     "last_stock_ta": "PENDING",
     "live": {
-      "price": 899.6,
-      "day_chg_pct": 0.011,
-      "week_chg_pct": 13.988849467815506,
-      "date": "2026-12-07"
+      "price": 877.2,
+      "day_chg_pct": -2.49,
+      "week_chg_pct": 5.986830181840158,
+      "date": "2026-12-08"
     },
     "chart_kind": "candles",
     "ohlc": [
@@ -6014,44 +6014,93 @@
         914.95,
         873.4,
         899.6
+      ],
+      [
+        "2026-12-08",
+        907.5,
+        921.4,
+        873.0,
+        877.2
       ]
     ],
     "sr_levels": [
       {
+        "method": "classical_pivot",
+        "kind": "PIVOT",
+        "price": 890.53,
+        "as_of": "2026-12-08"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R1",
+        "price": 908.07,
+        "as_of": "2026-12-08"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R2",
+        "price": 938.93,
+        "as_of": "2026-12-08"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R3",
+        "price": 956.47,
+        "as_of": "2026-12-08"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S1",
+        "price": 859.67,
+        "as_of": "2026-12-08"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S2",
+        "price": 842.13,
+        "as_of": "2026-12-08"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S3",
+        "price": 811.27,
+        "as_of": "2026-12-08"
+      },
+      {
         "method": "swing_high",
         "kind": "SH1",
         "price": 756.05,
-        "as_of": "2026-12-07"
+        "as_of": "2026-12-08"
       },
       {
         "method": "swing_low",
         "kind": "SL1",
         "price": 628.5,
-        "as_of": "2026-12-07"
+        "as_of": "2026-12-08"
       },
       {
         "method": "sma",
         "kind": "SMA50",
-        "price": 720.31,
-        "as_of": "2026-12-07"
+        "price": 723.32,
+        "as_of": "2026-12-08"
       },
       {
         "method": "sma",
         "kind": "SMA200",
-        "price": 705.07,
-        "as_of": "2026-12-07"
+        "price": 707.4,
+        "as_of": "2026-12-08"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_HIGH",
         "price": 964.9,
-        "as_of": "2026-12-07"
+        "as_of": "2026-12-08"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_LOW",
         "price": 371.75,
-        "as_of": "2026-12-07"
+        "as_of": "2026-12-08"
       }
     ],
     "operator_levels": [],
@@ -6066,10 +6115,18 @@
       },
       {
         "label": "SUPPORT",
-        "price": 720.31,
+        "price": 859.67,
         "dir": "below",
         "kind": "watch",
-        "why": "50-day SMA",
+        "why": "pivot S1",
+        "auto": true
+      },
+      {
+        "label": "RESISTANCE",
+        "price": 890.53,
+        "dir": "above",
+        "kind": "trim",
+        "why": "classical pivot",
         "auto": true
       },
       {
@@ -6084,25 +6141,32 @@
     "gate_levels_auto": true,
     "gate_check": [
       {
+        "label": "RESISTANCE",
+        "price": 890.53,
+        "dir": "above",
+        "kind": "trim",
+        "dist_pct": 1.5196078431372466
+      },
+      {
+        "label": "SUPPORT",
+        "price": 859.67,
+        "dir": "below",
+        "kind": "watch",
+        "dist_pct": -1.9984040127679077
+      },
+      {
         "label": "UPSIDE",
         "price": 964.9,
         "dir": "above",
         "kind": "trim",
-        "dist_pct": 7.258781680746994
-      },
-      {
-        "label": "SUPPORT",
-        "price": 720.31,
-        "dir": "below",
-        "kind": "watch",
-        "dist_pct": -19.929968875055586
+        "dist_pct": 9.997720018239846
       },
       {
         "label": "INVALIDATION",
         "price": 371.75,
         "dir": "below",
         "kind": "inv",
-        "dist_pct": -58.67607825700312
+        "dist_pct": -57.62083903328774
       }
     ],
     "scenario_ladder": [
@@ -6115,7 +6179,7 @@
       {
         "case": "base",
         "label": "Base: Range / accumulate",
-        "level": 899.6,
+        "level": 877.2,
         "note": "holds current band"
       },
       {

@@ -2,7 +2,7 @@
   "schema_version": "v1.0",
   "doc_type": "stock_page",
   "ticker": "SYRMA",
-  "emitted_at_utc": "2026-12-08T00:45:31+00:00",
+  "emitted_at_utc": "2026-12-08T14:42:49+00:00",
   "public": {
     "ticker": "SYRMA",
     "name": "SYRMA",
@@ -128,10 +128,10 @@
     ],
     "last_stock_ta": "PENDING",
     "live": {
-      "price": 1660.0,
-      "day_chg_pct": 4.917,
-      "week_chg_pct": 10.51930758988016,
-      "date": "2026-12-07"
+      "price": 1667.0,
+      "day_chg_pct": 0.422,
+      "week_chg_pct": 3.482525296418146,
+      "date": "2026-12-08"
     },
     "chart_kind": "candles",
     "ohlc": [
@@ -7470,50 +7470,99 @@
         1690.0,
         1592.0,
         1660.0
+      ],
+      [
+        "2026-12-08",
+        1654.5,
+        1677.0,
+        1630.2,
+        1667.0
       ]
     ],
     "sr_levels": [
       {
+        "method": "classical_pivot",
+        "kind": "PIVOT",
+        "price": 1658.07,
+        "as_of": "2026-12-08"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R1",
+        "price": 1685.93,
+        "as_of": "2026-12-08"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R2",
+        "price": 1704.87,
+        "as_of": "2026-12-08"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R3",
+        "price": 1732.73,
+        "as_of": "2026-12-08"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S1",
+        "price": 1639.13,
+        "as_of": "2026-12-08"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S2",
+        "price": 1611.27,
+        "as_of": "2026-12-08"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S3",
+        "price": 1592.33,
+        "as_of": "2026-12-08"
+      },
+      {
         "method": "swing_high",
         "kind": "SH1",
         "price": 1782.9,
-        "as_of": "2026-12-07"
+        "as_of": "2026-12-08"
       },
       {
         "method": "swing_low",
         "kind": "SL1",
         "price": 1433.1,
-        "as_of": "2026-12-07"
+        "as_of": "2026-12-08"
       },
       {
         "method": "swing_low",
         "kind": "SL2",
         "price": 1433.9,
-        "as_of": "2026-12-07"
+        "as_of": "2026-12-08"
       },
       {
         "method": "sma",
         "kind": "SMA50",
-        "price": 1582.31,
-        "as_of": "2026-12-07"
+        "price": 1581.68,
+        "as_of": "2026-12-08"
       },
       {
         "method": "sma",
         "kind": "SMA200",
-        "price": 1279.23,
-        "as_of": "2026-12-07"
+        "price": 1283.2,
+        "as_of": "2026-12-08"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_HIGH",
         "price": 1782.9,
-        "as_of": "2026-12-07"
+        "as_of": "2026-12-08"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_LOW",
         "price": 640.15,
-        "as_of": "2026-12-07"
+        "as_of": "2026-12-08"
       }
     ],
     "operator_levels": [],
@@ -7528,18 +7577,26 @@
       },
       {
         "label": "SUPPORT",
-        "price": 1582.31,
+        "price": 1658.07,
         "dir": "below",
         "kind": "watch",
-        "why": "50-day SMA",
+        "why": "classical pivot",
         "auto": true
       },
       {
         "label": "RESISTANCE",
+        "price": 1685.93,
+        "dir": "above",
+        "kind": "trim",
+        "why": "pivot R1",
+        "auto": true
+      },
+      {
+        "label": "UPSIDE",
         "price": 1782.9,
         "dir": "above",
         "kind": "trim",
-        "why": "60-day swing high",
+        "why": "52-week high",
         "auto": true
       }
     ],
@@ -7547,24 +7604,31 @@
     "gate_check": [
       {
         "label": "SUPPORT",
-        "price": 1582.31,
+        "price": 1658.07,
         "dir": "below",
         "kind": "watch",
-        "dist_pct": -4.680120481927714
+        "dist_pct": -0.5356928614277182
       },
       {
         "label": "RESISTANCE",
+        "price": 1685.93,
+        "dir": "above",
+        "kind": "trim",
+        "dist_pct": 1.1355728854229192
+      },
+      {
+        "label": "UPSIDE",
         "price": 1782.9,
         "dir": "above",
         "kind": "trim",
-        "dist_pct": 7.403614457831331
+        "dist_pct": 6.952609478104385
       },
       {
         "label": "INVALIDATION",
         "price": 640.15,
         "dir": "below",
         "kind": "inv",
-        "dist_pct": -61.43674698795181
+        "dist_pct": -61.5986802639472
       }
     ],
     "scenario_ladder": [
@@ -7577,7 +7641,7 @@
       {
         "case": "base",
         "label": "Base: Range / accumulate",
-        "level": 1660.0,
+        "level": 1667.0,
         "note": "holds current band"
       },
       {

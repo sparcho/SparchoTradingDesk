@@ -2,7 +2,7 @@
   "schema_version": "v1.0",
   "doc_type": "stock_page",
   "ticker": "CLEAN",
-  "emitted_at_utc": "2026-12-08T00:45:00+00:00",
+  "emitted_at_utc": "2026-12-08T14:42:12+00:00",
   "public": {
     "ticker": "CLEAN",
     "name": "Clean Science & Technology Ltd",
@@ -87,10 +87,10 @@
     "dr_briefs": [],
     "last_stock_ta": "PENDING",
     "live": {
-      "price": 668.05,
-      "day_chg_pct": -0.573,
-      "week_chg_pct": -2.495803838575498,
-      "date": "2026-12-07"
+      "price": 678.3,
+      "day_chg_pct": 1.534,
+      "week_chg_pct": 1.1256056653000306,
+      "date": "2026-12-08"
     },
     "chart_kind": "candles",
     "ohlc": [
@@ -8836,44 +8836,93 @@
         685.4,
         666.75,
         668.05
+      ],
+      [
+        "2026-12-08",
+        669.0,
+        694.0,
+        669.0,
+        678.3
       ]
     ],
     "sr_levels": [
       {
+        "method": "classical_pivot",
+        "kind": "PIVOT",
+        "price": 680.43,
+        "as_of": "2026-12-08"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R1",
+        "price": 691.87,
+        "as_of": "2026-12-08"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R2",
+        "price": 705.43,
+        "as_of": "2026-12-08"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R3",
+        "price": 716.87,
+        "as_of": "2026-12-08"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S1",
+        "price": 666.87,
+        "as_of": "2026-12-08"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S2",
+        "price": 655.43,
+        "as_of": "2026-12-08"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S3",
+        "price": 641.87,
+        "as_of": "2026-12-08"
+      },
+      {
         "method": "swing_low",
         "kind": "SL1",
         "price": 656.4,
-        "as_of": "2026-12-07"
+        "as_of": "2026-12-08"
       },
       {
         "method": "swing_low",
         "kind": "SL2",
         "price": 775.75,
-        "as_of": "2026-12-07"
+        "as_of": "2026-12-08"
       },
       {
         "method": "sma",
         "kind": "SMA50",
-        "price": 734.04,
-        "as_of": "2026-12-07"
+        "price": 730.87,
+        "as_of": "2026-12-08"
       },
       {
         "method": "sma",
         "kind": "SMA200",
-        "price": 763.86,
-        "as_of": "2026-12-07"
+        "price": 763.38,
+        "as_of": "2026-12-08"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_HIGH",
-        "price": 918.4,
-        "as_of": "2026-12-07"
+        "price": 915.0,
+        "as_of": "2026-12-08"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_LOW",
         "price": 656.4,
-        "as_of": "2026-12-07"
+        "as_of": "2026-12-08"
       }
     ],
     "operator_levels": [],
@@ -8887,16 +8936,24 @@
         "auto": true
       },
       {
+        "label": "SUPPORT",
+        "price": 666.87,
+        "dir": "below",
+        "kind": "watch",
+        "why": "pivot S1",
+        "auto": true
+      },
+      {
         "label": "RESISTANCE",
-        "price": 734.04,
+        "price": 680.43,
         "dir": "above",
         "kind": "trim",
-        "why": "50-day SMA",
+        "why": "classical pivot",
         "auto": true
       },
       {
         "label": "UPSIDE",
-        "price": 918.4,
+        "price": 915.0,
         "dir": "above",
         "kind": "trim",
         "why": "52-week high",
@@ -8906,25 +8963,32 @@
     "gate_levels_auto": true,
     "gate_check": [
       {
+        "label": "RESISTANCE",
+        "price": 680.43,
+        "dir": "above",
+        "kind": "trim",
+        "dist_pct": 0.3140203449800967
+      },
+      {
+        "label": "SUPPORT",
+        "price": 666.87,
+        "dir": "below",
+        "kind": "watch",
+        "dist_pct": -1.6850950906678388
+      },
+      {
         "label": "INVALIDATION",
         "price": 656.4,
         "dir": "below",
         "kind": "inv",
-        "dist_pct": -1.7438814459995475
-      },
-      {
-        "label": "RESISTANCE",
-        "price": 734.04,
-        "dir": "above",
-        "kind": "trim",
-        "dist_pct": 9.878003143477287
+        "dist_pct": -3.228659885006631
       },
       {
         "label": "UPSIDE",
-        "price": 918.4,
+        "price": 915.0,
         "dir": "above",
         "kind": "trim",
-        "dist_pct": 37.47473991467705
+        "dist_pct": 34.896063688633355
       }
     ],
     "scenario_ladder": [
@@ -8937,14 +9001,14 @@
       {
         "case": "base",
         "label": "Base: Range / accumulate",
-        "level": 668.05,
-        "note": "holds current band; reclaim Rs764 (200-SMA) to flip constructive"
+        "level": 678.3,
+        "note": "holds current band; reclaim Rs763 (200-SMA) to flip constructive"
       },
       {
         "case": "bull",
         "label": "Bull: Trend resumption",
-        "level": 918.4,
-        "note": "sustained move toward Rs918"
+        "level": 915.0,
+        "note": "sustained move toward Rs915"
       }
     ],
     "catalysts": [
