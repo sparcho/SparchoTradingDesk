@@ -2,7 +2,7 @@
   "schema_version": "v1.0",
   "doc_type": "stock_page",
   "ticker": "NIFTYBEES",
-  "emitted_at_utc": "2026-12-08T22:39:11+00:00",
+  "emitted_at_utc": "2026-12-09T17:06:59+00:00",
   "public": {
     "ticker": "NIFTYBEES",
     "name": "Nippon India ETF Nifty 50 BeES",
@@ -45,10 +45,10 @@
     "dr_briefs": [],
     "last_stock_ta": "PENDING",
     "live": {
-      "price": 296.29,
-      "day_chg_pct": 0.403,
-      "week_chg_pct": 0.08444804756114038,
-      "date": "2026-12-08"
+      "price": 296.03,
+      "day_chg_pct": -0.088,
+      "week_chg_pct": 1.1549632667008358,
+      "date": "2026-12-09"
     },
     "chart_kind": "candles",
     "ohlc": [
@@ -9214,9 +9214,58 @@
         298.37,
         293.5,
         296.29
+      ],
+      [
+        "2026-12-09",
+        296.29,
+        297.19,
+        295.1,
+        296.03
       ]
     ],
     "sr_levels": [
+      {
+        "method": "classical_pivot",
+        "kind": "PIVOT",
+        "price": 296.11,
+        "as_of": "2026-12-09"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R1",
+        "price": 297.11,
+        "as_of": "2026-12-09"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R2",
+        "price": 298.2,
+        "as_of": "2026-12-09"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R3",
+        "price": 299.2,
+        "as_of": "2026-12-09"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S1",
+        "price": 295.02,
+        "as_of": "2026-12-09"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S2",
+        "price": 294.02,
+        "as_of": "2026-12-09"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S3",
+        "price": 292.93,
+        "as_of": "2026-12-09"
+      },
       {
         "method": "swing_low",
         "kind": "SL1",
@@ -9260,10 +9309,18 @@
       },
       {
         "label": "SUPPORT",
-        "price": 272.62,
+        "price": 295.02,
         "dir": "below",
         "kind": "watch",
-        "why": "200-day SMA",
+        "why": "pivot S1",
+        "auto": true
+      },
+      {
+        "label": "RESISTANCE",
+        "price": 296.11,
+        "dir": "above",
+        "kind": "trim",
+        "why": "classical pivot",
         "auto": true
       },
       {
@@ -9278,25 +9335,32 @@
     "gate_levels_auto": true,
     "gate_check": [
       {
+        "label": "RESISTANCE",
+        "price": 296.11,
+        "dir": "above",
+        "kind": "trim",
+        "dist_pct": 0.02702428807892475
+      },
+      {
+        "label": "SUPPORT",
+        "price": 295.02,
+        "dir": "below",
+        "kind": "watch",
+        "dist_pct": -0.3411816369962473
+      },
+      {
         "label": "UPSIDE",
         "price": 297.55,
         "dir": "above",
         "kind": "trim",
-        "dist_pct": 0.4252590367545279
-      },
-      {
-        "label": "SUPPORT",
-        "price": 272.62,
-        "dir": "below",
-        "kind": "watch",
-        "dist_pct": -7.988794761888696
+        "dist_pct": 0.5134614734993206
       },
       {
         "label": "INVALIDATION",
         "price": 253.44,
         "dir": "below",
         "kind": "inv",
-        "dist_pct": -14.462182321374337
+        "dist_pct": -14.387055366010197
       }
     ],
     "scenario_ladder": [
@@ -9309,7 +9373,7 @@
       {
         "case": "base",
         "label": "Base: Range / accumulate",
-        "level": 296.29,
+        "level": 296.03,
         "note": "holds current band"
       },
       {
@@ -9324,7 +9388,7 @@
         "date": "2026-12-09",
         "kind": "fed",
         "weight": "high",
-        "event": "FOMC decision (Dec 8-9) — SEP / dot-plot refresh.",
+        "event": "FOMC decision (two-day meeting concludes today) — SEP / dot-plot refresh.",
         "source": "https://fedratecalc.com/fomc-meeting-schedule/",
         "ticker_specific": false
       },

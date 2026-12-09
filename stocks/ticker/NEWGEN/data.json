@@ -2,7 +2,7 @@
   "schema_version": "v1.0",
   "doc_type": "stock_page",
   "ticker": "NEWGEN",
-  "emitted_at_utc": "2026-12-08T22:39:09+00:00",
+  "emitted_at_utc": "2026-12-09T17:06:58+00:00",
   "public": {
     "ticker": "NEWGEN",
     "name": "NEWGEN",
@@ -128,10 +128,10 @@
     ],
     "last_stock_ta": "PENDING",
     "live": {
-      "price": 430.0,
-      "day_chg_pct": -0.428,
-      "week_chg_pct": 3.7144235407621746,
-      "date": "2026-12-08"
+      "price": 438.65,
+      "day_chg_pct": 2.012,
+      "week_chg_pct": 6.28786043130603,
+      "date": "2026-12-09"
     },
     "chart_kind": "candles",
     "ohlc": [
@@ -9157,44 +9157,93 @@
         434.7,
         424.5,
         430.0
+      ],
+      [
+        "2026-12-09",
+        433.0,
+        442.9,
+        430.05,
+        438.65
       ]
     ],
     "sr_levels": [
       {
+        "method": "classical_pivot",
+        "kind": "PIVOT",
+        "price": 437.2,
+        "as_of": "2026-12-09"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R1",
+        "price": 444.35,
+        "as_of": "2026-12-09"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R2",
+        "price": 450.05,
+        "as_of": "2026-12-09"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R3",
+        "price": 457.2,
+        "as_of": "2026-12-09"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S1",
+        "price": 431.5,
+        "as_of": "2026-12-09"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S2",
+        "price": 424.35,
+        "as_of": "2026-12-09"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S3",
+        "price": 418.65,
+        "as_of": "2026-12-09"
+      },
+      {
         "method": "swing_high",
         "kind": "SH1",
         "price": 493.9,
-        "as_of": "2026-12-08"
+        "as_of": "2026-12-09"
       },
       {
         "method": "swing_low",
         "kind": "SL1",
         "price": 442.55,
-        "as_of": "2026-12-08"
+        "as_of": "2026-12-09"
       },
       {
         "method": "sma",
         "kind": "SMA50",
-        "price": 446.12,
-        "as_of": "2026-12-08"
+        "price": 445.19,
+        "as_of": "2026-12-09"
       },
       {
         "method": "sma",
         "kind": "SMA200",
-        "price": 481.53,
-        "as_of": "2026-12-08"
+        "price": 481.41,
+        "as_of": "2026-12-09"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_HIGH",
         "price": 901.0,
-        "as_of": "2026-12-08"
+        "as_of": "2026-12-09"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_LOW",
         "price": 402.3,
-        "as_of": "2026-12-08"
+        "as_of": "2026-12-09"
       }
     ],
     "operator_levels": [],
@@ -9208,11 +9257,19 @@
         "auto": true
       },
       {
+        "label": "SUPPORT",
+        "price": 437.2,
+        "dir": "below",
+        "kind": "watch",
+        "why": "classical pivot",
+        "auto": true
+      },
+      {
         "label": "RESISTANCE",
-        "price": 446.12,
+        "price": 444.35,
         "dir": "above",
         "kind": "trim",
-        "why": "50-day SMA",
+        "why": "pivot R1",
         "auto": true
       },
       {
@@ -9227,25 +9284,32 @@
     "gate_levels_auto": true,
     "gate_check": [
       {
+        "label": "SUPPORT",
+        "price": 437.2,
+        "dir": "below",
+        "kind": "watch",
+        "dist_pct": -0.3305596717200476
+      },
+      {
         "label": "RESISTANCE",
-        "price": 446.12,
+        "price": 444.35,
         "dir": "above",
         "kind": "trim",
-        "dist_pct": 3.748837209302327
+        "dist_pct": 1.2994414681408972
       },
       {
         "label": "INVALIDATION",
         "price": 402.3,
         "dir": "below",
         "kind": "inv",
-        "dist_pct": -6.441860465116276
+        "dist_pct": -8.28678901174056
       },
       {
         "label": "UPSIDE",
         "price": 901.0,
         "dir": "above",
         "kind": "trim",
-        "dist_pct": 109.53488372093022
+        "dist_pct": 105.40294084121737
       }
     ],
     "scenario_ladder": [
@@ -9258,8 +9322,8 @@
       {
         "case": "base",
         "label": "Base: Range / accumulate",
-        "level": 430.0,
-        "note": "holds current band; reclaim Rs482 (200-SMA) to flip constructive"
+        "level": 438.65,
+        "note": "holds current band; reclaim Rs481 (200-SMA) to flip constructive"
       },
       {
         "case": "bull",
@@ -9273,7 +9337,7 @@
         "date": "2026-12-09",
         "kind": "fed",
         "weight": "high",
-        "event": "FOMC decision (Dec 8-9) — SEP / dot-plot refresh.",
+        "event": "FOMC decision (two-day meeting concludes today) — SEP / dot-plot refresh.",
         "source": "https://fedratecalc.com/fomc-meeting-schedule/",
         "ticker_specific": false
       },
