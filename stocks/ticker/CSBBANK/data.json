@@ -2,7 +2,7 @@
   "schema_version": "v1.0",
   "doc_type": "stock_page",
   "ticker": "CSBBANK",
-  "emitted_at_utc": "2026-12-11T04:07:24+00:00",
+  "emitted_at_utc": "2026-12-11T04:41:05+00:00",
   "public": {
     "ticker": "CSBBANK",
     "name": "CSB Bank Ltd",
@@ -94,9 +94,9 @@
     "dr_briefs": [],
     "last_stock_ta": "PENDING",
     "live": {
-      "price": 284.4,
-      "day_chg_pct": -0.664,
-      "week_chg_pct": -1.198540906722267,
+      "price": 283.75,
+      "day_chg_pct": -0.891,
+      "week_chg_pct": -1.4243529616119583,
       "date": "2026-12-11"
     },
     "chart_kind": "candles",
@@ -8869,51 +8869,51 @@
         "2026-12-11",
         287.0,
         287.15,
-        283.8,
-        284.4
+        283.2,
+        283.75
       ]
     ],
     "sr_levels": [
       {
         "method": "classical_pivot",
         "kind": "PIVOT",
-        "price": 285.12,
+        "price": 284.7,
         "as_of": "2026-12-11"
       },
       {
         "method": "classical_pivot",
         "kind": "R1",
-        "price": 286.43,
+        "price": 286.2,
         "as_of": "2026-12-11"
       },
       {
         "method": "classical_pivot",
         "kind": "R2",
-        "price": 288.47,
+        "price": 288.65,
         "as_of": "2026-12-11"
       },
       {
         "method": "classical_pivot",
         "kind": "R3",
-        "price": 289.78,
+        "price": 290.15,
         "as_of": "2026-12-11"
       },
       {
         "method": "classical_pivot",
         "kind": "S1",
-        "price": 283.08,
+        "price": 282.25,
         "as_of": "2026-12-11"
       },
       {
         "method": "classical_pivot",
         "kind": "S2",
-        "price": 281.77,
+        "price": 280.75,
         "as_of": "2026-12-11"
       },
       {
         "method": "classical_pivot",
         "kind": "S3",
-        "price": 279.73,
+        "price": 278.3,
         "as_of": "2026-12-11"
       },
       {
@@ -8943,13 +8943,13 @@
       {
         "method": "sma",
         "kind": "SMA50",
-        "price": 305.13,
+        "price": 305.1,
         "as_of": "2026-12-11"
       },
       {
         "method": "sma",
         "kind": "SMA200",
-        "price": 342.89,
+        "price": 342.88,
         "as_of": "2026-12-11"
       },
       {
@@ -8961,7 +8961,7 @@
       {
         "method": "annual_hilo",
         "kind": "52W_LOW",
-        "price": 285.4,
+        "price": 283.6,
         "as_of": "2026-12-11"
       }
     ],
@@ -8969,15 +8969,23 @@
     "gate_levels": [
       {
         "label": "SUPPORT",
-        "price": 283.08,
+        "price": 282.25,
         "dir": "below",
         "kind": "watch",
         "why": "pivot S1",
         "auto": true
       },
       {
+        "label": "INVALIDATION",
+        "price": 283.6,
+        "dir": "below",
+        "kind": "inv",
+        "why": "52-week low",
+        "auto": true
+      },
+      {
         "label": "RESISTANCE",
-        "price": 285.12,
+        "price": 284.7,
         "dir": "above",
         "kind": "trim",
         "why": "classical pivot",
@@ -8995,38 +9003,45 @@
     "gate_levels_auto": true,
     "gate_check": [
       {
+        "label": "INVALIDATION",
+        "price": 283.6,
+        "dir": "below",
+        "kind": "inv",
+        "dist_pct": -0.052863436123340005
+      },
+      {
         "label": "RESISTANCE",
-        "price": 285.12,
+        "price": 284.7,
         "dir": "above",
         "kind": "trim",
-        "dist_pct": 0.25316455696203494
+        "dist_pct": 0.33480176211453344
       },
       {
         "label": "SUPPORT",
-        "price": 283.08,
+        "price": 282.25,
         "dir": "below",
         "kind": "watch",
-        "dist_pct": -0.4641350210970441
+        "dist_pct": -0.5286343612334802
       },
       {
         "label": "UPSIDE",
         "price": 557.45,
         "dir": "above",
         "kind": "trim",
-        "dist_pct": 96.00914205344588
+        "dist_pct": 96.4581497797357
       }
     ],
     "scenario_ladder": [
       {
         "case": "bear",
         "label": "Bear: Thesis-break",
-        "level": 285.4,
-        "note": "daily close below Rs285 invalidates the structure"
+        "level": 283.6,
+        "note": "daily close below Rs284 invalidates the structure"
       },
       {
         "case": "base",
         "label": "Base: Range / accumulate",
-        "level": 284.4,
+        "level": 283.75,
         "note": "holds current band; reclaim Rs343 (200-SMA) to flip constructive"
       },
       {
