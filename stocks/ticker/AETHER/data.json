@@ -2,7 +2,7 @@
   "schema_version": "v1.0",
   "doc_type": "stock_page",
   "ticker": "AETHER",
-  "emitted_at_utc": "2026-12-15T23:29:15+00:00",
+  "emitted_at_utc": "2026-12-16T05:02:30+00:00",
   "public": {
     "ticker": "AETHER",
     "name": "AETHER",
@@ -156,10 +156,10 @@
     ],
     "last_stock_ta": "PENDING",
     "live": {
-      "price": 1884.9,
-      "day_chg_pct": -2.397,
-      "week_chg_pct": 0.31933578157432535,
-      "date": "2026-12-15"
+      "price": 1930.9,
+      "day_chg_pct": 2.44,
+      "week_chg_pct": -2.2180584392565934,
+      "date": "2026-12-16"
     },
     "chart_kind": "candles",
     "ohlc": [
@@ -7939,51 +7939,100 @@
         1948.6,
         1865.5,
         1884.9
+      ],
+      [
+        "2026-12-16",
+        1889.9,
+        1935.0,
+        1889.9,
+        1930.9
       ]
     ],
     "sr_levels": [
       {
+        "method": "classical_pivot",
+        "kind": "PIVOT",
+        "price": 1918.6,
+        "as_of": "2026-12-16"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R1",
+        "price": 1947.3,
+        "as_of": "2026-12-16"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R2",
+        "price": 1963.7,
+        "as_of": "2026-12-16"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R3",
+        "price": 1992.4,
+        "as_of": "2026-12-16"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S1",
+        "price": 1902.2,
+        "as_of": "2026-12-16"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S2",
+        "price": 1873.5,
+        "as_of": "2026-12-16"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S3",
+        "price": 1857.1,
+        "as_of": "2026-12-16"
+      },
+      {
         "method": "swing_high",
         "kind": "SH1",
         "price": 1799.8,
-        "as_of": "2026-12-15"
+        "as_of": "2026-12-16"
       },
       {
         "method": "swing_low",
         "kind": "SL1",
         "price": 1412.7,
-        "as_of": "2026-12-15"
+        "as_of": "2026-12-16"
       },
       {
         "method": "sma",
         "kind": "SMA50",
-        "price": 1687.37,
-        "as_of": "2026-12-15"
+        "price": 1692.86,
+        "as_of": "2026-12-16"
       },
       {
         "method": "sma",
         "kind": "SMA200",
-        "price": 1412.8,
-        "as_of": "2026-12-15"
+        "price": 1417.64,
+        "as_of": "2026-12-16"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_HIGH",
         "price": 1974.7,
-        "as_of": "2026-12-15"
+        "as_of": "2026-12-16"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_LOW",
-        "price": 815.9,
-        "as_of": "2026-12-15"
+        "price": 832.65,
+        "as_of": "2026-12-16"
       }
     ],
     "operator_levels": [],
     "gate_levels": [
       {
         "label": "INVALIDATION",
-        "price": 815.9,
+        "price": 832.65,
         "dir": "below",
         "kind": "inv",
         "why": "52-week low",
@@ -7991,10 +8040,18 @@
       },
       {
         "label": "SUPPORT",
-        "price": 1687.37,
+        "price": 1918.6,
         "dir": "below",
         "kind": "watch",
-        "why": "50-day SMA",
+        "why": "classical pivot",
+        "auto": true
+      },
+      {
+        "label": "RESISTANCE",
+        "price": 1947.3,
+        "dir": "above",
+        "kind": "trim",
+        "why": "pivot R1",
         "auto": true
       },
       {
@@ -8009,38 +8066,45 @@
     "gate_levels_auto": true,
     "gate_check": [
       {
+        "label": "SUPPORT",
+        "price": 1918.6,
+        "dir": "below",
+        "kind": "watch",
+        "dist_pct": -0.6370086488166233
+      },
+      {
+        "label": "RESISTANCE",
+        "price": 1947.3,
+        "dir": "above",
+        "kind": "trim",
+        "dist_pct": 0.8493448650888117
+      },
+      {
         "label": "UPSIDE",
         "price": 1974.7,
         "dir": "above",
         "kind": "trim",
-        "dist_pct": 4.764178471006416
-      },
-      {
-        "label": "SUPPORT",
-        "price": 1687.37,
-        "dir": "below",
-        "kind": "watch",
-        "dist_pct": -10.479601039842972
+        "dist_pct": 2.2683722616396476
       },
       {
         "label": "INVALIDATION",
-        "price": 815.9,
+        "price": 832.65,
         "dir": "below",
         "kind": "inv",
-        "dist_pct": -56.71388402567775
+        "dist_pct": -56.87762183437775
       }
     ],
     "scenario_ladder": [
       {
         "case": "bear",
         "label": "Bear: Thesis-break",
-        "level": 815.9,
-        "note": "daily close below Rs816 invalidates the structure"
+        "level": 832.65,
+        "note": "daily close below Rs833 invalidates the structure"
       },
       {
         "case": "base",
         "label": "Base: Range / accumulate",
-        "level": 1884.9,
+        "level": 1930.9,
         "note": "holds current band"
       },
       {

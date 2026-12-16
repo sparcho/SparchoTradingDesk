@@ -2,7 +2,7 @@
   "schema_version": "v1.0",
   "doc_type": "stock_page",
   "ticker": "TATAPOWER",
-  "emitted_at_utc": "2026-12-15T23:30:04+00:00",
+  "emitted_at_utc": "2026-12-16T05:03:20+00:00",
   "public": {
     "ticker": "TATAPOWER",
     "name": "Tata Power",
@@ -128,10 +128,10 @@
     ],
     "last_stock_ta": "PENDING",
     "live": {
-      "price": 327.95,
-      "day_chg_pct": 1.157,
-      "week_chg_pct": -0.3191489361702162,
-      "date": "2026-12-15"
+      "price": 325.45,
+      "day_chg_pct": -0.762,
+      "week_chg_pct": -0.68660360085444,
+      "date": "2026-12-16"
     },
     "chart_kind": "candles",
     "ohlc": [
@@ -9185,56 +9185,105 @@
         330.6,
         325.1,
         327.95
+      ],
+      [
+        "2026-12-16",
+        324.8,
+        327.4,
+        324.55,
+        325.45
       ]
     ],
     "sr_levels": [
       {
+        "method": "classical_pivot",
+        "kind": "PIVOT",
+        "price": 325.8,
+        "as_of": "2026-12-16"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R1",
+        "price": 327.05,
+        "as_of": "2026-12-16"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R2",
+        "price": 328.65,
+        "as_of": "2026-12-16"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R3",
+        "price": 329.9,
+        "as_of": "2026-12-16"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S1",
+        "price": 324.2,
+        "as_of": "2026-12-16"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S2",
+        "price": 322.95,
+        "as_of": "2026-12-16"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S3",
+        "price": 321.35,
+        "as_of": "2026-12-16"
+      },
+      {
         "method": "swing_high",
         "kind": "SH1",
         "price": 364.55,
-        "as_of": "2026-12-15"
+        "as_of": "2026-12-16"
       },
       {
         "method": "swing_low",
         "kind": "SL1",
         "price": 320.05,
-        "as_of": "2026-12-15"
+        "as_of": "2026-12-16"
       },
       {
         "method": "swing_low",
         "kind": "SL2",
         "price": 335.0,
-        "as_of": "2026-12-15"
+        "as_of": "2026-12-16"
       },
       {
         "method": "swing_low",
         "kind": "SL3",
         "price": 335.65,
-        "as_of": "2026-12-15"
+        "as_of": "2026-12-16"
       },
       {
         "method": "sma",
         "kind": "SMA50",
-        "price": 341.42,
-        "as_of": "2026-12-15"
+        "price": 340.85,
+        "as_of": "2026-12-16"
       },
       {
         "method": "sma",
         "kind": "SMA200",
-        "price": 378.42,
-        "as_of": "2026-12-15"
+        "price": 378.13,
+        "as_of": "2026-12-16"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_HIGH",
         "price": 461.8,
-        "as_of": "2026-12-15"
+        "as_of": "2026-12-16"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_LOW",
         "price": 320.05,
-        "as_of": "2026-12-15"
+        "as_of": "2026-12-16"
       }
     ],
     "operator_levels": [],
@@ -9248,11 +9297,19 @@
         "auto": true
       },
       {
+        "label": "SUPPORT",
+        "price": 324.2,
+        "dir": "below",
+        "kind": "watch",
+        "why": "pivot S1",
+        "auto": true
+      },
+      {
         "label": "RESISTANCE",
-        "price": 341.42,
+        "price": 325.8,
         "dir": "above",
         "kind": "trim",
-        "why": "50-day SMA",
+        "why": "classical pivot",
         "auto": true
       },
       {
@@ -9267,25 +9324,32 @@
     "gate_levels_auto": true,
     "gate_check": [
       {
+        "label": "RESISTANCE",
+        "price": 325.8,
+        "dir": "above",
+        "kind": "trim",
+        "dist_pct": 0.10754340144416123
+      },
+      {
+        "label": "SUPPORT",
+        "price": 324.2,
+        "dir": "below",
+        "kind": "watch",
+        "dist_pct": -0.3840835765862652
+      },
+      {
         "label": "INVALIDATION",
         "price": 320.05,
         "dir": "below",
         "kind": "inv",
-        "dist_pct": -2.408903796310406
-      },
-      {
-        "label": "RESISTANCE",
-        "price": 341.42,
-        "dir": "above",
-        "kind": "trim",
-        "dist_pct": 4.107333434974852
+        "dist_pct": -1.6592410508526587
       },
       {
         "label": "UPSIDE",
         "price": 461.8,
         "dir": "above",
         "kind": "trim",
-        "dist_pct": 40.814148498246695
+        "dist_pct": 41.89583653402981
       }
     ],
     "scenario_ladder": [
@@ -9298,7 +9362,7 @@
       {
         "case": "base",
         "label": "Base: Range / accumulate",
-        "level": 327.95,
+        "level": 325.45,
         "note": "holds current band; reclaim Rs378 (200-SMA) to flip constructive"
       },
       {
