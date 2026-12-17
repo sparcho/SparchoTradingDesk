@@ -1,7 +1,7 @@
 {
   "schema_version": "v1.1",
   "doc_type": "equity_dashboard_aggregate",
-  "emitted_at_utc": "2026-12-17T17:11:39+00:00",
+  "emitted_at_utc": "2026-12-17T21:28:35+00:00",
   "meta": {
     "doctrine_refs": [
       "V-31",
@@ -11,7 +11,7 @@
     "held_count": 4,
     "held_locked": true,
     "lens_run_date": "2026-12-17",
-    "last_price_refresh": "2026-12-17T17:11:39+00:00"
+    "last_price_refresh": "2026-12-17T21:28:35+00:00"
   },
   "book": {
     "as_of": "2026-11-30",
@@ -1452,7 +1452,8 @@
     "sessions_stale": 0,
     "status": "OK",
     "score_version": "F128",
-    "refreshed_at_utc": "2026-12-17T17:11:39+00:00"
+    "refreshed_at_utc": "2026-12-17T21:28:35+00:00",
+    "error": "live pull lagged (price_as_of 2026-12-16 < published 2026-12-17); kept the fresher stamp — no regression"
   },
   "flags": {
     "P0": [
@@ -2013,7 +2014,7 @@
       {
         "id": "DXY",
         "status": "REDUCE",
-        "reading": "106.15",
+        "reading": "106.05",
         "threshold": "<102",
         "note": "106.189 vs <102 -> REDUCE (auto-refreshed 2026-12-17 22:34 IST) -- >102 weekly close = reduce-50 (V-06)"
       },
@@ -2027,7 +2028,7 @@
       {
         "id": "HORMUZ",
         "status": "OK",
-        "reading": "oil $87.53",
+        "reading": "oil $87.46",
         "threshold": "oil <$105",
         "note": "87.57 vs oil <$105 -> OK (auto-refreshed 2026-12-17 22:34 IST) -- war-premium / S10.1 correlated-cascade gate (Brent proxy)"
       },
@@ -2048,7 +2049,7 @@
     ],
     "macro": {
       "TNX": {
-        "value": 4.974999904632568,
+        "value": 4.970999717712402,
         "as_of": "2026-12-17T22:31:44+0530",
         "gate_status": "FAIL",
         "gate_threshold": "<4.45%"
@@ -2060,13 +2061,13 @@
         "gate_threshold": "<94 / <96 wkly"
       },
       "DXY": {
-        "value": 106.1510009765625,
+        "value": 106.05000305175781,
         "as_of": "2026-12-17T22:31:44+0530",
         "gate_status": "REDUCE",
         "gate_threshold": "<102"
       },
       "BRENT": {
-        "value": 87.52999877929688,
+        "value": 87.45999908447266,
         "as_of": "2026-12-17T22:31:44+0530",
         "gate_status": "OK",
         "gate_threshold": "oil <$105"
@@ -13094,7 +13095,7 @@
   },
   "staleness": {
     "schema": "v1",
-    "computed_at_utc": "2026-12-17T17:11:39+00:00",
+    "computed_at_utc": "2026-12-17T21:28:35+00:00",
     "desk": "equity",
     "any_stale": true,
     "any_dim": false,
@@ -13140,7 +13141,7 @@
         "reason": "fresh — YELLOW (score 53, 2026-12-17)",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": "regime_refresh",
         "ui_targets": [
           "regime-card"
@@ -13167,10 +13168,10 @@
         "is_stale": true,
         "severity": "warn",
         "dim": false,
-        "reason": "STALE — as-of 2026-12-01 is 12 session(s) behind today (tolerance 5); produced by operator broker drop on the operator substrate.",
+        "reason": "STALE — as-of 2026-12-01 is 13 session(s) behind today (tolerance 5); produced by operator broker drop on the operator substrate.",
         "since": "2026-12-01",
         "age_min": null,
-        "sessions_stale": 12,
+        "sessions_stale": 13,
         "heal": null,
         "ui_targets": []
       },
@@ -13209,10 +13210,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-12-17 (0 session(s) behind)",
+        "reason": "fresh - as-of 2026-12-17 (1 session(s) behind)",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13223,10 +13224,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-12-17 (0 session(s) behind)",
+        "reason": "fresh - as-of 2026-12-17 (1 session(s) behind)",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13240,7 +13241,7 @@
         "reason": "no freshness SLA by declaration - as-of 2026-12-17 is the furthest date IN the block, not when it was last updated; F260727 routing layer: open decisions with owners and deadlines, derived from FLAGS frontmatter. allow_empty is correct - zero open decisions is a real and good state. It has no freshness SLA because it moves only when a flag does; what matters is that OVERDUE items reach the desk.",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13251,10 +13252,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-12-17 (0 session(s) behind)",
+        "reason": "fresh - as-of 2026-12-17 (1 session(s) behind)",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13268,7 +13269,7 @@
         "reason": "no freshness SLA by declaration - as-of 2026-12-17 is the furthest date IN the block, not when it was last updated; F260725 C1: fib study coverage, the tracker that replaced the retired screener-alpha panel. Moves only when the operator banks a new read, so it has no freshness SLA - but the count must be non-zero, since zero verified banks means the fire gate can never fire.",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13279,10 +13280,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-12-17 (0 session(s) behind)",
+        "reason": "fresh - as-of 2026-12-17 (1 session(s) behind)",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13293,10 +13294,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-12-17 (0 session(s) behind)",
+        "reason": "fresh - as-of 2026-12-17 (1 session(s) behind)",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13307,10 +13308,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-12-17 (0 session(s) behind)",
+        "reason": "fresh - as-of 2026-12-17 (1 session(s) behind)",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13321,10 +13322,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-09-30 (56 session(s) behind)",
+        "reason": "fresh - as-of 2026-09-30 (57 session(s) behind)",
         "since": "2026-09-30",
         "age_min": null,
-        "sessions_stale": 56,
+        "sessions_stale": 57,
         "heal": null,
         "ui_targets": []
       },
@@ -13335,10 +13336,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-12-17 (0 session(s) behind)",
+        "reason": "fresh - as-of 2026-12-17 (1 session(s) behind)",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13349,10 +13350,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-12-17 (0 session(s) behind)",
+        "reason": "fresh - as-of 2026-12-17 (1 session(s) behind)",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13363,10 +13364,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-12-17 (0 session(s) behind)",
+        "reason": "fresh - as-of 2026-12-17 (1 session(s) behind)",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13377,10 +13378,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-12-17 (0 session(s) behind)",
+        "reason": "fresh - as-of 2026-12-17 (1 session(s) behind)",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13391,10 +13392,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh - as-of 2026-12-17 (0 session(s) behind)",
+        "reason": "fresh - as-of 2026-12-17 (1 session(s) behind)",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13419,10 +13420,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh — as-of 2026-12-17 (0 session(s) behind) [carried: sealed, not re-read from here]",
+        "reason": "fresh — as-of 2026-12-17 (1 session(s) behind) [carried: sealed, not re-read from here]",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13433,10 +13434,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh — as-of 2026-12-17 (0 session(s) behind) [carried: sealed, not re-read from here]",
+        "reason": "fresh — as-of 2026-12-17 (1 session(s) behind) [carried: sealed, not re-read from here]",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13447,10 +13448,10 @@
         "is_stale": true,
         "severity": "warn",
         "dim": false,
-        "reason": "STALE — as-of 2026-07-28 is 102 session(s) behind today (tolerance 70); produced by order_book_tracker.py (F100) on the laptop substrate. [carried: this block is sealed and cannot be re-read from here]",
+        "reason": "STALE — as-of 2026-07-28 is 103 session(s) behind today (tolerance 70); produced by order_book_tracker.py (F100) on the laptop substrate. [carried: this block is sealed and cannot be re-read from here]",
         "since": "2026-07-28",
         "age_min": null,
-        "sessions_stale": 102,
+        "sessions_stale": 103,
         "heal": null,
         "ui_targets": []
       },
@@ -13461,10 +13462,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh — as-of 2026-12-17 (0 session(s) behind) [carried: sealed, not re-read from here]",
+        "reason": "fresh — as-of 2026-12-17 (1 session(s) behind) [carried: sealed, not re-read from here]",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13475,10 +13476,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh — as-of 2026-12-17 (0 session(s) behind) [carried: sealed, not re-read from here]",
+        "reason": "fresh — as-of 2026-12-17 (1 session(s) behind) [carried: sealed, not re-read from here]",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13489,10 +13490,10 @@
         "is_stale": true,
         "severity": "warn",
         "dim": false,
-        "reason": "STALE — as-of 2026-11-12 is 25 session(s) behind today (tolerance 10); produced by real_scorecard.py on the operator substrate. [carried: this block is sealed and cannot be re-read from here]",
+        "reason": "STALE — as-of 2026-11-12 is 26 session(s) behind today (tolerance 10); produced by real_scorecard.py on the operator substrate. [carried: this block is sealed and cannot be re-read from here]",
         "since": "2026-11-12",
         "age_min": null,
-        "sessions_stale": 25,
+        "sessions_stale": 26,
         "heal": null,
         "ui_targets": []
       },
@@ -13503,10 +13504,10 @@
         "is_stale": true,
         "severity": "warn",
         "dim": false,
-        "reason": "STALE — as-of 2026-11-11 is 26 session(s) behind today (tolerance 3); produced by trade_tracker_emit.py on the laptop substrate. [carried: this block is sealed and cannot be re-read from here]",
+        "reason": "STALE — as-of 2026-11-11 is 27 session(s) behind today (tolerance 3); produced by trade_tracker_emit.py on the laptop substrate. [carried: this block is sealed and cannot be re-read from here]",
         "since": "2026-11-11",
         "age_min": null,
-        "sessions_stale": 26,
+        "sessions_stale": 27,
         "heal": null,
         "ui_targets": []
       },
@@ -13517,7 +13518,7 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "empty by declaration (allow_empty) — nothing to date; producer trade_tracker_emit.py liveness is judged by its dated sibling blocks [carried: sealed, not re-read from here]",
+        "reason": "empty by declaration (allow_empty) — nothing to date; producer trade_tracker_emit.py liveness is judged by its dated sibling blocks [carried: sealed, not re-read from here] [carried: sealed, not re-read from here]",
         "since": null,
         "age_min": null,
         "sessions_stale": null,
@@ -13531,10 +13532,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh — as-of 2026-12-17 (0 session(s) behind) [carried: sealed, not re-read from here]",
+        "reason": "fresh — as-of 2026-12-17 (1 session(s) behind) [carried: sealed, not re-read from here]",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13545,10 +13546,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh — as-of 2026-12-17 (0 session(s) behind) [carried: sealed, not re-read from here]",
+        "reason": "fresh — as-of 2026-12-17 (1 session(s) behind) [carried: sealed, not re-read from here]",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       },
@@ -13559,10 +13560,10 @@
         "is_stale": false,
         "severity": "info",
         "dim": false,
-        "reason": "fresh — as-of 2026-12-17 (0 session(s) behind) [carried: sealed, not re-read from here]",
+        "reason": "fresh — as-of 2026-12-17 (1 session(s) behind) [carried: sealed, not re-read from here]",
         "since": "2026-12-17",
         "age_min": null,
-        "sessions_stale": 0,
+        "sessions_stale": 1,
         "heal": null,
         "ui_targets": []
       }
