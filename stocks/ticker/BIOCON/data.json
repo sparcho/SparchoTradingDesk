@@ -2,7 +2,7 @@
   "schema_version": "v1.0",
   "doc_type": "stock_page",
   "ticker": "BIOCON",
-  "emitted_at_utc": "2026-12-16T20:31:06+00:00",
+  "emitted_at_utc": "2026-12-17T10:06:07+00:00",
   "public": {
     "ticker": "BIOCON",
     "name": "BIOCON",
@@ -114,10 +114,10 @@
     ],
     "last_stock_ta": "PENDING",
     "live": {
-      "price": 422.25,
-      "day_chg_pct": 1.649,
-      "week_chg_pct": 8.324781939456129,
-      "date": "2026-12-16"
+      "price": 429.9,
+      "day_chg_pct": 1.812,
+      "week_chg_pct": 8.987197363417414,
+      "date": "2026-12-17"
     },
     "chart_kind": "candles",
     "ohlc": [
@@ -9178,50 +9178,99 @@
         427.05,
         418.3,
         422.25
+      ],
+      [
+        "2026-12-17",
+        420.9,
+        432.55,
+        419.9,
+        429.9
       ]
     ],
     "sr_levels": [
       {
+        "method": "classical_pivot",
+        "kind": "PIVOT",
+        "price": 427.45,
+        "as_of": "2026-12-17"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R1",
+        "price": 435.0,
+        "as_of": "2026-12-17"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R2",
+        "price": 440.1,
+        "as_of": "2026-12-17"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R3",
+        "price": 447.65,
+        "as_of": "2026-12-17"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S1",
+        "price": 422.35,
+        "as_of": "2026-12-17"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S2",
+        "price": 414.8,
+        "as_of": "2026-12-17"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S3",
+        "price": 409.7,
+        "as_of": "2026-12-17"
+      },
+      {
         "method": "swing_high",
         "kind": "SH1",
         "price": 370.95,
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       {
         "method": "swing_low",
         "kind": "SL1",
         "price": 323.5,
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       {
         "method": "swing_low",
         "kind": "SL2",
         "price": 356.7,
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       {
         "method": "sma",
         "kind": "SMA50",
-        "price": 363.52,
-        "as_of": "2026-12-16"
+        "price": 364.76,
+        "as_of": "2026-12-17"
       },
       {
         "method": "sma",
         "kind": "SMA200",
-        "price": 390.72,
-        "as_of": "2026-12-16"
+        "price": 390.92,
+        "as_of": "2026-12-17"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_HIGH",
         "price": 440.7,
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_LOW",
         "price": 323.5,
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       }
     ],
     "operator_levels": [],
@@ -9236,10 +9285,18 @@
       },
       {
         "label": "SUPPORT",
-        "price": 390.72,
+        "price": 427.45,
         "dir": "below",
         "kind": "watch",
-        "why": "200-day SMA",
+        "why": "classical pivot",
+        "auto": true
+      },
+      {
+        "label": "RESISTANCE",
+        "price": 435.0,
+        "dir": "above",
+        "kind": "trim",
+        "why": "pivot R1",
         "auto": true
       },
       {
@@ -9254,25 +9311,32 @@
     "gate_levels_auto": true,
     "gate_check": [
       {
+        "label": "SUPPORT",
+        "price": 427.45,
+        "dir": "below",
+        "kind": "watch",
+        "dist_pct": -0.5698999767387738
+      },
+      {
+        "label": "RESISTANCE",
+        "price": 435.0,
+        "dir": "above",
+        "kind": "trim",
+        "dist_pct": 1.1863224005582746
+      },
+      {
         "label": "UPSIDE",
         "price": 440.7,
         "dir": "above",
         "kind": "trim",
-        "dist_pct": 4.36944937833037
-      },
-      {
-        "label": "SUPPORT",
-        "price": 390.72,
-        "dir": "below",
-        "kind": "watch",
-        "dist_pct": -7.467140319715802
+        "dist_pct": 2.512212142358691
       },
       {
         "label": "INVALIDATION",
         "price": 323.5,
         "dir": "below",
         "kind": "inv",
-        "dist_pct": -23.38661930136175
+        "dist_pct": -24.749941846941145
       }
     ],
     "scenario_ladder": [
@@ -9285,7 +9349,7 @@
       {
         "case": "base",
         "label": "Base: Range / accumulate",
-        "level": 422.25,
+        "level": 429.9,
         "note": "holds current band"
       },
       {

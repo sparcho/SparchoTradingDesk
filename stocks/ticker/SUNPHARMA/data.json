@@ -2,7 +2,7 @@
   "schema_version": "v1.0",
   "doc_type": "stock_page",
   "ticker": "SUNPHARMA",
-  "emitted_at_utc": "2026-12-16T20:31:47+00:00",
+  "emitted_at_utc": "2026-12-17T10:06:39+00:00",
   "public": {
     "ticker": "SUNPHARMA",
     "name": "Sun Pharmaceutical Industries Ltd",
@@ -51,10 +51,10 @@
     ],
     "last_stock_ta": "PENDING",
     "live": {
-      "price": 2084.3,
-      "day_chg_pct": 3.04,
-      "week_chg_pct": 8.557291666666677,
-      "date": "2026-12-16"
+      "price": 2083.0,
+      "day_chg_pct": -0.062,
+      "week_chg_pct": 7.53187754891333,
+      "date": "2026-12-17"
     },
     "chart_kind": "candles",
     "ohlc": [
@@ -9115,50 +9115,99 @@
         2084.3,
         2021.3,
         2084.3
+      ],
+      [
+        "2026-12-17",
+        2072.0,
+        2095.2,
+        2070.6001,
+        2083.0
       ]
     ],
     "sr_levels": [
       {
+        "method": "classical_pivot",
+        "kind": "PIVOT",
+        "price": 2082.93,
+        "as_of": "2026-12-17"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R1",
+        "price": 2095.27,
+        "as_of": "2026-12-17"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R2",
+        "price": 2107.53,
+        "as_of": "2026-12-17"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R3",
+        "price": 2119.87,
+        "as_of": "2026-12-17"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S1",
+        "price": 2070.67,
+        "as_of": "2026-12-17"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S2",
+        "price": 2058.33,
+        "as_of": "2026-12-17"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S3",
+        "price": 2046.07,
+        "as_of": "2026-12-17"
+      },
+      {
         "method": "swing_high",
         "kind": "SH1",
         "price": 1915.0,
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       {
         "method": "swing_low",
         "kind": "SL1",
         "price": 1740.0,
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       {
         "method": "swing_low",
         "kind": "SL2",
         "price": 1860.0,
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       {
         "method": "sma",
         "kind": "SMA50",
-        "price": 1848.65,
-        "as_of": "2026-12-16"
+        "price": 1854.27,
+        "as_of": "2026-12-17"
       },
       {
         "method": "sma",
         "kind": "SMA200",
-        "price": 1843.06,
-        "as_of": "2026-12-16"
+        "price": 1844.82,
+        "as_of": "2026-12-17"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_HIGH",
-        "price": 2084.3,
-        "as_of": "2026-12-16"
+        "price": 2085.0,
+        "as_of": "2026-12-17"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_LOW",
         "price": 1589.3,
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       }
     ],
     "operator_levels": [],
@@ -9173,10 +9222,26 @@
       },
       {
         "label": "SUPPORT",
-        "price": 1860.0,
+        "price": 2082.93,
         "dir": "below",
         "kind": "watch",
-        "why": "60-day swing low (2)",
+        "why": "classical pivot",
+        "auto": true
+      },
+      {
+        "label": "UPSIDE",
+        "price": 2085.0,
+        "dir": "above",
+        "kind": "trim",
+        "why": "52-week high",
+        "auto": true
+      },
+      {
+        "label": "RESISTANCE",
+        "price": 2095.27,
+        "dir": "above",
+        "kind": "trim",
+        "why": "pivot R1",
         "auto": true
       }
     ],
@@ -9184,17 +9249,31 @@
     "gate_check": [
       {
         "label": "SUPPORT",
-        "price": 1860.0,
+        "price": 2082.93,
         "dir": "below",
         "kind": "watch",
-        "dist_pct": -10.761406707287827
+        "dist_pct": -0.003360537686037624
+      },
+      {
+        "label": "UPSIDE",
+        "price": 2085.0,
+        "dir": "above",
+        "kind": "trim",
+        "dist_pct": 0.09601536245799328
+      },
+      {
+        "label": "RESISTANCE",
+        "price": 2095.27,
+        "dir": "above",
+        "kind": "trim",
+        "dist_pct": 0.589054248679788
       },
       {
         "label": "INVALIDATION",
         "price": 1589.3,
         "dir": "below",
         "kind": "inv",
-        "dist_pct": -23.748980473060506
+        "dist_pct": -23.701392222755644
       }
     ],
     "scenario_ladder": [
@@ -9207,14 +9286,14 @@
       {
         "case": "base",
         "label": "Base: Range / accumulate",
-        "level": 2084.3,
+        "level": 2083.0,
         "note": "holds current band"
       },
       {
         "case": "bull",
         "label": "Bull: Trend resumption",
-        "level": 2084.3,
-        "note": "sustained move toward Rs2084"
+        "level": 2085.0,
+        "note": "sustained move toward Rs2085"
       }
     ],
     "catalysts": [

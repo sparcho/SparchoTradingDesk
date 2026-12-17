@@ -2,7 +2,7 @@
   "schema_version": "v1.0",
   "doc_type": "stock_page",
   "ticker": "VAML",
-  "emitted_at_utc": "2026-12-16T20:31:53+00:00",
+  "emitted_at_utc": "2026-12-17T10:06:44+00:00",
   "public": {
     "ticker": "VAML",
     "name": "Vedanta Aluminium Metal Ltd",
@@ -108,10 +108,10 @@
     "dr_briefs": [],
     "last_stock_ta": "PENDING",
     "live": {
-      "price": 384.6,
-      "day_chg_pct": -0.543,
-      "week_chg_pct": -4.41158195600845,
-      "date": "2026-12-16"
+      "price": 365.0,
+      "day_chg_pct": -5.096,
+      "week_chg_pct": -5.927835051546391,
+      "date": "2026-12-17"
     },
     "chart_kind": "candles",
     "ohlc": [
@@ -982,38 +982,87 @@
         402.0,
         381.45,
         384.6
+      ],
+      [
+        "2026-12-17",
+        384.05,
+        387.95,
+        363.1,
+        365.0
       ]
     ],
     "sr_levels": [
       {
+        "method": "classical_pivot",
+        "kind": "PIVOT",
+        "price": 372.02,
+        "as_of": "2026-12-17"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R1",
+        "price": 380.93,
+        "as_of": "2026-12-17"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R2",
+        "price": 396.87,
+        "as_of": "2026-12-17"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "R3",
+        "price": 405.78,
+        "as_of": "2026-12-17"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S1",
+        "price": 356.08,
+        "as_of": "2026-12-17"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S2",
+        "price": 347.17,
+        "as_of": "2026-12-17"
+      },
+      {
+        "method": "classical_pivot",
+        "kind": "S3",
+        "price": 331.23,
+        "as_of": "2026-12-17"
+      },
+      {
         "method": "swing_low",
         "kind": "SL1",
         "price": 344.35,
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       {
         "method": "swing_low",
         "kind": "SL2",
         "price": 351.15,
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       {
         "method": "sma",
         "kind": "SMA50",
-        "price": 375.65,
-        "as_of": "2026-12-16"
+        "price": 374.99,
+        "as_of": "2026-12-17"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_HIGH",
         "price": 495.9,
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       },
       {
         "method": "annual_hilo",
         "kind": "52W_LOW",
         "price": 344.35,
-        "as_of": "2026-12-16"
+        "as_of": "2026-12-17"
       }
     ],
     "operator_levels": [],
@@ -1028,10 +1077,18 @@
       },
       {
         "label": "SUPPORT",
-        "price": 375.65,
+        "price": 356.08,
         "dir": "below",
         "kind": "watch",
-        "why": "50-day SMA",
+        "why": "pivot S1",
+        "auto": true
+      },
+      {
+        "label": "RESISTANCE",
+        "price": 372.02,
+        "dir": "above",
+        "kind": "trim",
+        "why": "classical pivot",
         "auto": true
       },
       {
@@ -1046,25 +1103,32 @@
     "gate_levels_auto": true,
     "gate_check": [
       {
+        "label": "RESISTANCE",
+        "price": 372.02,
+        "dir": "above",
+        "kind": "trim",
+        "dist_pct": 1.9232876712328717
+      },
+      {
         "label": "SUPPORT",
-        "price": 375.65,
+        "price": 356.08,
         "dir": "below",
         "kind": "watch",
-        "dist_pct": -2.3270930837233608
+        "dist_pct": -2.4438356164383603
       },
       {
         "label": "INVALIDATION",
         "price": 344.35,
         "dir": "below",
         "kind": "inv",
-        "dist_pct": -10.46541861674467
+        "dist_pct": -5.657534246575336
       },
       {
         "label": "UPSIDE",
         "price": 495.9,
         "dir": "above",
         "kind": "trim",
-        "dist_pct": 28.939157566302637
+        "dist_pct": 35.863013698630134
       }
     ],
     "scenario_ladder": [
@@ -1077,7 +1141,7 @@
       {
         "case": "base",
         "label": "Base: Range / accumulate",
-        "level": 384.6,
+        "level": 365.0,
         "note": "holds current band"
       },
       {
