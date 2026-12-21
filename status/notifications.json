@@ -1,8 +1,41 @@
 {
   "schema_version": "v1",
   "doc_type": "notifications_feed",
-  "updated_at_utc": "2026-12-20T20:57:42+00:00",
+  "updated_at_utc": "2026-12-21T00:11:41+00:00",
   "events": [
+    {
+      "ts": "2026-12-21T05:41:35+05:30",
+      "ts_utc": "2026-12-21T00:11:35+00:00",
+      "severity": "🟡",
+      "level": "warn",
+      "subsystem": "equity-dashboard",
+      "spotted": "equity aggregate 193m stale (tol 90m, off-hours)",
+      "action_taken": "re-triggered live-refresh Action",
+      "outcome": "pending",
+      "source": "cloud-watchdog"
+    },
+    {
+      "ts": "2026-12-21T05:41:37+05:30",
+      "ts_utc": "2026-12-21T00:11:37+00:00",
+      "severity": "🟡",
+      "level": "warn",
+      "subsystem": "silver-dashboard",
+      "spotted": "silver aggregate 162m stale",
+      "action_taken": "re-triggered silver 20-min refresh Action",
+      "outcome": "pending",
+      "source": "cloud-watchdog"
+    },
+    {
+      "ts": "2026-12-21T05:41:38+05:30",
+      "ts_utc": "2026-12-21T00:11:38+00:00",
+      "severity": "🔴",
+      "level": "alert",
+      "subsystem": "silver:live-parity",
+      "spotted": "LIVE site shows 2 grayed item(s): block:sr_levels, block:thesis_gates",
+      "action_taken": "logged - refresh re-triggered. No producer is recorded on these blocks, so ownership cannot be attributed - that is itself the finding.. If a block stays grayed across runs, check whether its PRODUCER is failing before suspecting the build or CDN.",
+      "outcome": "pending",
+      "source": "cloud-watchdog"
+    },
     {
       "ts": "2026-12-21T02:27:38+05:30",
       "ts_utc": "2026-12-20T20:57:38+00:00",
@@ -517,39 +550,6 @@
       "subsystem": "silver:live-parity",
       "spotted": "LIVE site shows 2 grayed item(s): block:sr_levels, block:thesis_gates",
       "action_taken": "logged - refresh re-triggered. No producer is recorded on these blocks, so ownership cannot be attributed - that is itself the finding.. If a block stays grayed across runs, check whether its PRODUCER is failing before suspecting the build or CDN.",
-      "outcome": "pending",
-      "source": "cloud-watchdog"
-    },
-    {
-      "ts": "2026-12-14T05:52:34+05:30",
-      "ts_utc": "2026-12-14T00:22:34+00:00",
-      "severity": "🟡",
-      "level": "warn",
-      "subsystem": "equity-dashboard",
-      "spotted": "equity aggregate 2633m stale (tol 90m, off-hours)",
-      "action_taken": "re-triggered live-refresh Action",
-      "outcome": "pending",
-      "source": "cloud-watchdog"
-    },
-    {
-      "ts": "2026-12-14T05:52:36+05:30",
-      "ts_utc": "2026-12-14T00:22:36+00:00",
-      "severity": "🟡",
-      "level": "warn",
-      "subsystem": "silver-dashboard",
-      "spotted": "silver aggregate 95m stale",
-      "action_taken": "re-triggered silver 20-min refresh Action",
-      "outcome": "pending",
-      "source": "cloud-watchdog"
-    },
-    {
-      "ts": "2026-12-14T05:52:39+05:30",
-      "ts_utc": "2026-12-14T00:22:39+00:00",
-      "severity": "🟡",
-      "level": "warn",
-      "subsystem": "silver-book",
-      "spotted": "(event redacted — would have exposed sensitive data)",
-      "action_taken": "(redacted)",
       "outcome": "pending",
       "source": "cloud-watchdog"
     }
