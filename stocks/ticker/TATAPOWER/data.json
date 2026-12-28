@@ -2,7 +2,7 @@
   "schema_version": "v1.0",
   "doc_type": "stock_page",
   "ticker": "TATAPOWER",
-  "emitted_at_utc": "2026-12-28T04:46:35+00:00",
+  "emitted_at_utc": "2026-12-28T11:09:50+00:00",
   "public": {
     "ticker": "TATAPOWER",
     "name": "Tata Power",
@@ -128,9 +128,9 @@
     ],
     "last_stock_ta": "PENDING",
     "live": {
-      "price": 314.25,
-      "day_chg_pct": -0.836,
-      "week_chg_pct": -3.89908256880734,
+      "price": 317.7,
+      "day_chg_pct": 0.252,
+      "week_chg_pct": -2.8440366972477102,
       "date": "2026-12-28"
     },
     "chart_kind": "candles",
@@ -9231,52 +9231,52 @@
       [
         "2026-12-28",
         315.05,
-        316.65,
-        313.75,
-        314.25
+        318.25,
+        313.5,
+        317.7
       ]
     ],
     "sr_levels": [
       {
         "method": "classical_pivot",
         "kind": "PIVOT",
-        "price": 314.88,
+        "price": 316.48,
         "as_of": "2026-12-28"
       },
       {
         "method": "classical_pivot",
         "kind": "R1",
-        "price": 316.02,
+        "price": 319.47,
         "as_of": "2026-12-28"
       },
       {
         "method": "classical_pivot",
         "kind": "R2",
-        "price": 317.78,
+        "price": 321.23,
         "as_of": "2026-12-28"
       },
       {
         "method": "classical_pivot",
         "kind": "R3",
-        "price": 318.92,
+        "price": 324.22,
         "as_of": "2026-12-28"
       },
       {
         "method": "classical_pivot",
         "kind": "S1",
-        "price": 313.12,
+        "price": 314.72,
         "as_of": "2026-12-28"
       },
       {
         "method": "classical_pivot",
         "kind": "S2",
-        "price": 311.98,
+        "price": 311.73,
         "as_of": "2026-12-28"
       },
       {
         "method": "classical_pivot",
         "kind": "S3",
-        "price": 310.22,
+        "price": 309.97,
         "as_of": "2026-12-28"
       },
       {
@@ -9300,13 +9300,13 @@
       {
         "method": "sma",
         "kind": "SMA50",
-        "price": 337.45,
+        "price": 337.52,
         "as_of": "2026-12-28"
       },
       {
         "method": "sma",
         "kind": "SMA200",
-        "price": 376.22,
+        "price": 376.23,
         "as_of": "2026-12-28"
       },
       {
@@ -9318,7 +9318,7 @@
       {
         "method": "annual_hilo",
         "kind": "52W_LOW",
-        "price": 314.45,
+        "price": 316.9,
         "as_of": "2026-12-28"
       }
     ],
@@ -9326,18 +9326,26 @@
     "gate_levels": [
       {
         "label": "SUPPORT",
-        "price": 313.12,
+        "price": 316.48,
         "dir": "below",
         "kind": "watch",
-        "why": "pivot S1",
+        "why": "classical pivot",
+        "auto": true
+      },
+      {
+        "label": "INVALIDATION",
+        "price": 316.9,
+        "dir": "below",
+        "kind": "inv",
+        "why": "52-week low",
         "auto": true
       },
       {
         "label": "RESISTANCE",
-        "price": 314.88,
+        "price": 319.47,
         "dir": "above",
         "kind": "trim",
-        "why": "classical pivot",
+        "why": "pivot R1",
         "auto": true
       },
       {
@@ -9352,38 +9360,45 @@
     "gate_levels_auto": true,
     "gate_check": [
       {
-        "label": "RESISTANCE",
-        "price": 314.88,
-        "dir": "above",
-        "kind": "trim",
-        "dist_pct": 0.20047732696897227
+        "label": "INVALIDATION",
+        "price": 316.9,
+        "dir": "below",
+        "kind": "inv",
+        "dist_pct": -0.25180988353793243
       },
       {
         "label": "SUPPORT",
-        "price": 313.12,
+        "price": 316.48,
         "dir": "below",
         "kind": "watch",
-        "dist_pct": -0.35958631662688795
+        "dist_pct": -0.3840100723953322
+      },
+      {
+        "label": "RESISTANCE",
+        "price": 319.47,
+        "dir": "above",
+        "kind": "trim",
+        "dist_pct": 0.5571293673276798
       },
       {
         "label": "UPSIDE",
         "price": 461.8,
         "dir": "above",
         "kind": "trim",
-        "dist_pct": 46.95306284805092
+        "dist_pct": 45.35725527226945
       }
     ],
     "scenario_ladder": [
       {
         "case": "bear",
         "label": "Bear: Thesis-break",
-        "level": 314.45,
-        "note": "daily close below Rs314 invalidates the structure"
+        "level": 316.9,
+        "note": "daily close below Rs317 invalidates the structure"
       },
       {
         "case": "base",
         "label": "Base: Range / accumulate",
-        "level": 314.25,
+        "level": 317.7,
         "note": "holds current band; reclaim Rs376 (200-SMA) to flip constructive"
       },
       {
